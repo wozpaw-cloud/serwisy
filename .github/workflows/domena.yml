@@ -53,7 +53,7 @@ jobs:
             for u in $S/ https://www.cenaoddewelopera.pl/ $S/szukaj/ $S/miasta/poznan/ $S/obszary/wielkopolskie.json $S/szukaj.json; do
               r=$(curl -sS -m 20 -o /tmp/strona -w "%{http_code} %{size_download}B %{time_total}s" "$u" 2>&1 | tail -1)
               t=$(grep -o "<title>[^<]*" /tmp/strona 2>/dev/null | head -1 | sed 's/<title>//')
-              m=$(grep -o 'Najtańsze oferty\|Wyszukiwarka województw, powiatów i gmin\|data-cheap-picker' /tmp/strona 2>/dev/null | sort -u | paste -sd, -)
+              m=$(grep -o 'Najtańsze oferty\|Wyszukiwarka województw, powiatów i gmin\|data-cheap-picker\|cennikach deweloperów z [0-9]* [a-ząćęłńóśźż]* [0-9]*' /tmp/strona 2>/dev/null | sort -u | paste -sd, -)
               j=$(case "$u" in *obszary*) jq -c '{powiaty: (.powiaty|length), gminy: (.gminy|length), miejscowosci: (.miejscowosci|length), oferty: (.offers|length)}' /tmp/strona 2>&1;; esac)
               echo "$u -> $r ${t:+| $t}${m:+ | jest: $m}${j:+ | $j}"
             done
