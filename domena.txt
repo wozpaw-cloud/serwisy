@@ -1,0 +1,27 @@
+czas: 2026-11-28T19:38:35Z
+== Klucz ==
+klucz użytkownika: active
+klucz konta: 1000 Invalid API Token
+== Domeny (strefy) widoczne dla klucza ==
+cenaoddewelopera.pl  stan=active  serwery=vasilii.ns.cloudflare.com,wally.ns.cloudflare.com  to_konto=true
+== Worker ==
+worker cenaoddewelopera istnieje: tak
+subdomena workers.dev konta: cenyoddewelopera
+domeny podpięte pod workery: cenaoddewelopera.pl->cenaoddewelopera, www.cenaoddewelopera.pl->cenaoddewelopera
+== cenaoddewelopera.pl ==
+trasy workerów (odczyt): tak
+rekordy DNS w Cloudflare:
+  brak dostępu (10000 Authentication error)
+publiczny DNS: NS=vasilii.ns.cloudflare.com. wally.ns.cloudflare.com.  A=172.67.154.97 104.21.48.167  www=104.21.48.167 172.67.154.97 
+== cenaoddewelopera.pl w publicznym DNS ==
+NS=vasilii.ns.cloudflare.com. wally.ns.cloudflare.com.  A=104.21.48.167 172.67.154.97 
+DNSSEC (rekord DS u rejestratora, powinien być pusty): 
+wpis w rejestrze .pl (bez pamięci podręcznej): vasilii.ns.cloudflare.com. wally.ns.cloudflare.com. 
+odpowiedź serwera Cloudflare: vasilii.ns.cloudflare.com. wally.ns.cloudflare.com. 
+== Serwis na żywo ==
+https://cenaoddewelopera.pl/ -> 200 88152B 0.167315s | Cena od dewelopera: ceny mieszkań i domów z cenników deweloperów | jest: Najtańsze oferty,Wyszukiwarka województw, powiatów i gmin,data-cheap-picker
+https://www.cenaoddewelopera.pl/ -> 200 88152B 0.129911s | Cena od dewelopera: ceny mieszkań i domów z cenników deweloperów | jest: Najtańsze oferty,Wyszukiwarka województw, powiatów i gmin,data-cheap-picker
+https://cenaoddewelopera.pl/szukaj/ -> 200 149832B 0.353870s | Wyszukiwarka: województwa, powiaty, gminy | Cena od dewelopera | jest: Wyszukiwarka województw, powiatów i gmin
+https://cenaoddewelopera.pl/miasta/poznan/ -> 200 201326B 0.272694s | Ceny mieszkań od deweloperów: Poznań | Cena od dewelopera | jest: Najtańsze oferty
+https://cenaoddewelopera.pl/obszary/wielkopolskie.json -> 200 80287B 0.246925s  | {"powiaty":40,"gminy":91,"miejscowosci":179,"oferty":290}
+https://cenaoddewelopera.pl/szukaj.json -> 200 1181805B 0.499375s 
