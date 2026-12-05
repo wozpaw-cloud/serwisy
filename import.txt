@@ -1,0 +1,57 @@
+lista zbiorów z pliku: 19393
+import: 681 z 19393 zbiorów, nowych cenników 47 (z XML deweloperów 2), błędów 75
+import: 1160 z 19393 zbiorów, nowych cenników 89 (z XML deweloperów 3), błędów 146
+import: 1614 z 19393 zbiorów, nowych cenników 98 (z XML deweloperów 3), błędów 216
+import: 2069 z 19393 zbiorów, nowych cenników 120 (z XML deweloperów 4), błędów 356
+import: 2367 z 19393 zbiorów, nowych cenników 142 (z XML deweloperów 4), błędów 504
+import: 2699 z 19393 zbiorów, nowych cenników 164 (z XML deweloperów 4), błędów 614
+import: 3317 z 19393 zbiorów, nowych cenników 177 (z XML deweloperów 4), błędów 745
+import: 4549 z 19393 zbiorów, nowych cenników 187 (z XML deweloperów 5), błędów 778
+import: 5383 z 19393 zbiorów, nowych cenników 224 (z XML deweloperów 5), błędów 816
+import: 6081 z 19393 zbiorów, nowych cenników 308 (z XML deweloperów 7), błędów 845
+import: 6680 z 19393 zbiorów, nowych cenników 585 (z XML deweloperów 10), błędów 847
+import: 7190 z 19393 zbiorów, nowych cenników 899 (z XML deweloperów 13), błędów 848
+import: 7687 z 19393 zbiorów, nowych cenników 1174 (z XML deweloperów 22), błędów 848
+import: 8480 z 19393 zbiorów, nowych cenników 1597 (z XML deweloperów 31), błędów 848
+import: 9184 z 19393 zbiorów, nowych cenników 1997 (z XML deweloperów 55), błędów 848
+import: 9900 z 19393 zbiorów, nowych cenników 2380 (z XML deweloperów 82), błędów 848
+import: sprawdzono 10580 zbiorów, nowych cenników 2384 (z plików XML deweloperów 86), błędów 848, uśpionych pominiętych 8813
+{
+ "status": "ok",
+ "asOf": "2026-12-05",
+ "unitsInOffer": 170256,
+ "files": 2384,
+ "problems": 2027,
+ "przyczyny": {
+  "blad: plik nie jest cennikiem (obraz albo PDF)": 404,
+  "blad: stary format Excel (.xls) nie jest obsługiwany": 194,
+  "odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Iden": 96,
+  "blad: fetch failed": 57,
+  "blad: plik XML dewelopera: HTTP 404 przy pobieraniu": 52,
+  "blad: plik XML dewelopera: fetch failed": 52,
+  "blad: HTTP 404 przy pobieraniu": 49,
+  "odrzucony: brak kolumn: city": 39,
+  "odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pr": 36,
+  "odrzucony: brak kolumn: unitRef": 24,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":1}": 18,
+  "blad: plik XML dewelopera: HTTP 403 przy pobieraniu": 18,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":2}": 14,
+  "odrzucony: brak opisu": 13,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":9}": 12,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":16}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":18}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":3}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":8}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":4}": 9,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":7}": 9,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":10}": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":38}": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":11}": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":29}": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":20}": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":15}": 8,
+  "odrzucony: brak kolumn: city, unitRef, priceM2": 7,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":5}": 7,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":48}": 7
+ }
+}

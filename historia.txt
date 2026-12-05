@@ -1,0 +1,25 @@
+lista zbiorów (id): strona 20, zbiorów 1972 z 19476, 96 s
+lista zbiorów (id): strona 40, zbiorów 3941 z 19476, 207 s
+lista zbiorów (id): strona 60, zbiorów 5936 z 19476, 276 s
+lista zbiorów (id): strona 80, zbiorów 7934 z 19476, 357 s
+lista zbiorów (id): strona 100, zbiorów 9931 z 19476, 444 s
+lista zbiorów (-id): strona 20, zbiorów 11930 z 19476, 500 s
+lista zbiorów (-id): strona 40, zbiorów 13928 z 19476, 573 s
+lista zbiorów (-id): strona 60, zbiorów 15926 z 19476, 658 s
+lista zbiorów (-id): strona 80, zbiorów 17923 z 19476, 724 s
+lista zbiorów (-id): strona 100, zbiorów 19393 z 19476, 818 s
+lista zbiorów: 19393 zbiorów z cenami (portal podaje 19476 dla frazy w tytule), z plikiem XML dewelopera: 6090
+historia: lista gotowa, zbiorów 5, cenników do wczytania 5, błędów API 0
+{"historia":{"zbiory":19393,"doWczytania":5,"pozostalo":0,"bledyApi":0,"bledyPlikow":0,"limitCzasu":false}}
+{
+ "status": "historia",
+ "asOf": "2026-12-05",
+ "unitsInOffer": 170260,
+ "files": 5,
+ "problems": 3,
+ "przyczyny": {
+  "odrzucony: nowe kolumny: Województwo przedsięwzięcia deweloperskiego | Powiat przedsięwzięc": 1,
+  "odrzucony: brak kolumn: city": 1,
+  "ostrzezenie: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":3}": 1
+ }
+}
