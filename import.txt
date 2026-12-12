@@ -1,0 +1,60 @@
+Worksheet name Dane inwestycji ul. Tyniecka 167G-S, Kraków 30-376 exceeds 31 chars. This will be truncated
+Worksheet name Dane inwestycji ul. Tyniecka 167G-S, Kraków 30-376 exceeds 31 chars. This will be truncated
+import: 7331 z 19516 zbiorów, nowych cenników 1235 (z XML deweloperów 668), błędów 1085
+import: 7450 z 19516 zbiorów, nowych cenników 1328 (z XML deweloperów 719), błędów 1095
+import: 7562 z 19516 zbiorów, nowych cenników 1409 (z XML deweloperów 773), błędów 1106
+import: 7737 z 19516 zbiorów, nowych cenników 1547 (z XML deweloperów 844), błędów 1120
+import: 8036 z 19516 zbiorów, nowych cenników 1695 (z XML deweloperów 930), błędów 1134
+import: 8324 z 19516 zbiorów, nowych cenników 1788 (z XML deweloperów 1023), błędów 1138
+import: 8514 z 19516 zbiorów, nowych cenników 1874 (z XML deweloperów 1109), błędów 1149
+import: 8672 z 19516 zbiorów, nowych cenników 1946 (z XML deweloperów 1179), błędów 1159
+import: 8857 z 19516 zbiorów, nowych cenników 2037 (z XML deweloperów 1268), błędów 1169
+import: 9056 z 19516 zbiorów, nowych cenników 2123 (z XML deweloperów 1354), błędów 1179
+import: 9319 z 19516 zbiorów, nowych cenników 2215 (z XML deweloperów 1445), błędów 1191
+import: 9549 z 19516 zbiorów, nowych cenników 2287 (z XML deweloperów 1517), błędów 1207
+import: 9769 z 19516 zbiorów, nowych cenników 2366 (z XML deweloperów 1593), błędów 1225
+import: 9935 z 19516 zbiorów, nowych cenników 2428 (z XML deweloperów 1655), błędów 1235
+import: 10138 z 19516 zbiorów, nowych cenników 2489 (z XML deweloperów 1716), błędów 1246
+import: 10222 z 19516 zbiorów, nowych cenników 2512 (z XML deweloperów 1739), błędów 1258
+import: 10390 z 19516 zbiorów, nowych cenników 2560 (z XML deweloperów 1786), błędów 1273
+import: 10481 z 19516 zbiorów, nowych cenników 2586 (z XML deweloperów 1812), błędów 1284
+import: sprawdzono 10617 zbiorów, nowych cenników 2642 (z plików XML deweloperów 1866), błędów 1292, uśpionych pominiętych 8899
+{
+ "status": "ok",
+ "asOf": "2026-12-12",
+ "unitsInOffer": 170794,
+ "files": 2642,
+ "problems": 2595,
+ "przyczyny": {
+  "blad: plik nie jest cennikiem (obraz albo PDF)": 404,
+  "blad: plik XML dewelopera: fetch failed": 364,
+  "blad: stary format Excel (.xls) nie jest obsługiwany": 199,
+  "blad: fetch failed": 107,
+  "odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Iden": 81,
+  "blad: plik XML dewelopera: HTTP 403 przy pobieraniu": 67,
+  "odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pr": 58,
+  "blad: plik XML dewelopera: HTTP 404 przy pobieraniu": 50,
+  "odrzucony: brak kolumn: city": 45,
+  "blad: HTTP 404 przy pobieraniu": 42,
+  "odrzucony: brak kolumn: unitRef": 34,
+  "blad: plik XML dewelopera: HTTP 429 przy pobieraniu": 30,
+  "odrzucony: brak opisu": 16,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":1}": 16,
+  "odrzucony: brak kolumn: city, unitRef, priceM2": 15,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":2}": 12,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":7}": 12,
+  "blad: plik XML dewelopera: HTTP 400 przy pobieraniu": 12,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":6}": 11,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":25}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":11}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":5}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":3}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":20}": 9,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":4}": 9,
+  "odrzucony: brak kolumn: city, priceM2": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":40}": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":63}": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":26}": 8,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":9}": 8
+ }
+}
