@@ -1,0 +1,22 @@
+Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+Uploaded 1000 of 12267 assets
+Uploaded 2000 of 12267 assets
+Uploaded 3000 of 12267 assets
+Uploaded 4000 of 12267 assets
+Uploaded 5000 of 12267 assets
+Uploaded 6000 of 12267 assets
+Uploaded 7000 of 12267 assets
+Uploaded 8000 of 12267 assets
+Uploaded 8951 of 12267 assets
+Uploaded 9799 of 12267 assets
+Uploaded 10509 of 12267 assets
+Uploaded 11076 of 12267 assets
+Uploaded 11492 of 12267 assets
+Uploaded 11971 of 12267 assets
+Uploaded 11987 of 12267 assets
+Uploaded 12267 of 12267 assets
+✨ Success! Uploaded 12267 files (9 already uploaded) (23.35 sec)
+Uploaded cenaoddewelopera (29.96 sec)
+Deployed cenaoddewelopera triggers (0.74 sec)
+  cenaoddewelopera.pl (custom domain)
+  www.cenaoddewelopera.pl (custom domain)

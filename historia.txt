@@ -1,0 +1,31 @@
+lista zbiorów (id): strona 20, zbiorów 1972 z 19807, 91 s
+lista zbiorów (id): strona 40, zbiorów 3941 z 19807, 188 s
+lista zbiorów (id): strona 60, zbiorów 5936 z 19807, 263 s
+lista zbiorów (id): strona 80, zbiorów 7934 z 19806, 361 s
+lista zbiorów (id): strona 100, zbiorów 9931 z 19806, 432 s
+lista zbiorów (-id): strona 20, zbiorów 11930 z 19806, 473 s
+lista zbiorów (-id): strona 40, zbiorów 13928 z 19806, 529 s
+lista zbiorów (-id): strona 60, zbiorów 15926 z 19806, 645 s
+lista zbiorów (-id): strona 80, zbiorów 17924 z 19806, 729 s
+lista zbiorów (-id): strona 100, zbiorów 19723 z 19806, 847 s
+lista zbiorów: 19723 zbiorów z cenami (portal podaje 19806 dla frazy w tytule), z plikiem XML dewelopera: 6262
+historia: lista gotowa, zbiorów 24, cenników do wczytania 31, błędów API 0
+{"historia":{"zbiory":19723,"doWczytania":24,"pozostalo":0,"bledyApi":0,"bledyPlikow":0,"limitCzasu":false}}
+{
+ "status": "historia",
+ "asOf": "2026-12-18",
+ "unitsInOffer": 174314,
+ "files": 31,
+ "problems": 15,
+ "przyczyny": {
+  "odrzucony: brak kolumn: city": 6,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":21}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":22,\"nie lokal mieszkalny (parking, komó": 1,
+  "ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":31}": 1,
+  "ostrzezenie: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":3}": 1,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":110}": 1,
+  "odrzucony: brak kolumn: city, unitRef, priceM2": 1,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":16}": 1,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":10}": 1
+ }
+}

@@ -1,0 +1,1329 @@
+{
+ "generated": "2026-12-19T11:48:31.093Z",
+ "alarms": [
+  {
+   "level": "informacja",
+   "text": "403 × blad: plik nie jest cennikiem (obraz albo PDF)"
+  },
+  {
+   "level": "informacja",
+   "text": "210 × blad: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "informacja",
+   "text": "204 × blad: stary format Excel (.xls) nie jest obsługiwany"
+  },
+  {
+   "level": "informacja",
+   "text": "177 × blad: fetch failed"
+  },
+  {
+   "level": "informacja",
+   "text": "92 × odrzucony: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "informacja",
+   "text": "72 × odrzucony: brak kolumn: city"
+  },
+  {
+   "level": "informacja",
+   "text": "55 × odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pr"
+  },
+  {
+   "level": "informacja",
+   "text": "52 × odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Iden"
+  },
+  {
+   "level": "informacja",
+   "text": "41 × blad: HTTP 404 przy pobieraniu"
+  },
+  {
+   "level": "informacja",
+   "text": "37 × blad: plik XML dewelopera: HTTP 404 przy pobieraniu"
+  },
+  {
+   "level": "informacja",
+   "text": "31 × blad: plik XML dewelopera: HTTP 403 przy pobieraniu"
+  },
+  {
+   "level": "informacja",
+   "text": "29 × odrzucony: brak kolumn: unitRef"
+  },
+  {
+   "level": "informacja",
+   "text": "28 × blad: plik XML dewelopera: HTTP 429 przy pobieraniu"
+  },
+  {
+   "level": "informacja",
+   "text": "16 × odrzucony: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "informacja",
+   "text": "14 × odrzucony: brak opisu"
+  },
+  {
+   "level": "informacja",
+   "text": "14 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":14}"
+  },
+  {
+   "level": "informacja",
+   "text": "12 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":7}"
+  },
+  {
+   "level": "informacja",
+   "text": "12 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":16}"
+  },
+  {
+   "level": "informacja",
+   "text": "11 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":19}"
+  },
+  {
+   "level": "informacja",
+   "text": "11 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":5}"
+  },
+  {
+   "level": "informacja",
+   "text": "11 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":2}"
+  },
+  {
+   "level": "informacja",
+   "text": "10 × odrzucony: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "informacja",
+   "text": "10 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":1}"
+  },
+  {
+   "level": "informacja",
+   "text": "10 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":13}"
+  },
+  {
+   "level": "informacja",
+   "text": "10 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":3}"
+  },
+  {
+   "level": "informacja",
+   "text": "9 × odrzucony: brak kolumn: priceM2"
+  },
+  {
+   "level": "informacja",
+   "text": "9 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "level": "informacja",
+   "text": "9 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":11}"
+  },
+  {
+   "level": "informacja",
+   "text": "9 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":40}"
+  },
+  {
+   "level": "informacja",
+   "text": "8 × ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":5}"
+  },
+  {
+   "level": "blad",
+   "text": "5042: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "5096: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "5399: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "5562: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "5645: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "5664: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "5714: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "5755: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "5756: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "5758: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "5759: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "5813: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "5820: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "5846: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "5923: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "5974: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "6045: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "6072: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "6281: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "6285: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "6366: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "6466: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "6525: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "6598: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "7013: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "7044: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "7785: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "8155: nowe kolumny: Cena miejsca parkingowego brutto | Zmiana ceny (data) | Zmiana ceny brutto | Strona internetowa dewelopera"
+  },
+  {
+   "level": "blad",
+   "text": "8147: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "8377: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "8378: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "8380: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "8714: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "8772: nowe kolumny: Naniższa cena z ostatnich 30 dni | Pow. działki | stan prawny | STANDARD"
+  },
+  {
+   "level": "blad",
+   "text": "8752: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "8862: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "8864: nowe kolumny: Nr wpisu do CEi DG | Ceny ofertowe za dzień"
+  },
+  {
+   "level": "blad",
+   "text": "8985: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "9135: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "9624: nowe kolumny: Adres strony internetowej | Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy oraz cenę i świadczenia pieniężne, o których mowa w art. 19a ust. 1 pkt 2 i 3 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  },
+  {
+   "level": "blad",
+   "text": "9585: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "9970: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "10215: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "10220: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "10456: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "level": "blad",
+   "text": "10796: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "11223: nowe kolumny: nazwa"
+  },
+  {
+   "level": "blad",
+   "text": "11224: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "13050: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "13771: nowe kolumny: Dodatkowe lokalizacje | Metraż [m2] | Cena pełna [PLN] | Rodzaj części | Oznaczenie części"
+  },
+  {
+   "level": "blad",
+   "text": "13950: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "14108: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "14809: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "14976: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "15015: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "15016: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "15021: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "15102: brak kolumn: unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "15362: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "16110: nowe kolumny: L.p. | Cena brutto lokalu uwzględniająca cenę lokalu stanowiącą iloczyn powierzchni oraz metrażu i innych składowych ceny, o których mowa w art. 19a ust. 1 pkt 1), 2) lub 3)"
+  },
+  {
+   "level": "blad",
+   "text": "16307: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "16789: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "18226: nowe kolumny: inwestycja | link"
+  },
+  {
+   "level": "blad",
+   "text": "20016: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "20121: nowe kolumny: Nr REGGON | Udział w gruncie cena [zł] | Wykończenie cena/m2 [zł] | Wykończenie cena [zł]"
+  },
+  {
+   "level": "blad",
+   "text": "21866: nowe kolumny: Lp. | Pełna własność/Udziały ze wskazaniem | Cena netto  | Całkowita cena netto  | Całkowita cena brutto"
+  },
+  {
+   "level": "blad",
+   "text": "22134: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "22266: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "44838: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "44647: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "44733: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "44408: brak kolumn: city, unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "44405: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "44151: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "44152: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "44150: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "44149: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "44078: brak kolumn: unitRef"
+  },
+  {
+   "level": "blad",
+   "text": "43124: nowe kolumny: Adres strony internetowej | Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy oraz cenę i świadczenia pieniężne, o których mowa w art. 19a ust. 1 pkt 2 i 3 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  },
+  {
+   "level": "blad",
+   "text": "42947: nowe kolumny: Dystrybutorzy | Adres_email | Adres_strony_www"
+  },
+  {
+   "level": "blad",
+   "text": "42899: nowe kolumny: Dystrybutorzy | Adres_email | Adres_strony_www"
+  },
+  {
+   "level": "blad",
+   "text": "41756: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "41466: brak kolumn: unitRef, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "40408: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "39949: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "39719: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "37648: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "36976: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "35565: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "35251: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "35142: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "34996: nowe kolumny:  dom jednorodzinny |  będących przedmiotem umowy zł |  będących przedmiotem umowy |  o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali |  o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali"
+  },
+  {
+   "level": "blad",
+   "text": "33995: nowe kolumny: Województwo adresu lokalu | Powiat adresu lokalu | Gmina adresu lokalu | Miejscowość adresu lokalu | Ulica adresu lokalu"
+  },
+  {
+   "level": "blad",
+   "text": "33881: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "33380: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "32556: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "31807: nowe kolumny: Adres e-mail | Strona WWW dewelopera | Ulica inwestycji | Nr nieruchomości (inwestycja) | Kod pocztowy (inwestycja)"
+  },
+  {
+   "level": "blad",
+   "text": "30384: nowe kolumny: kod_lokalu | kraj | url_inwestycji | zrodlo_danych"
+  },
+  {
+   "level": "blad",
+   "text": "29886: nowe kolumny: Adres strony internetowej | Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy oraz cenę i świadczenia pieniężne, o których mowa w art. 19a ust. 1 pkt 2 i 3 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  },
+  {
+   "level": "blad",
+   "text": "29655: nowe kolumny: Województwo adresu lokalu | Powiat adresu lokalu | Gmina adresu lokalu | Miejscowość adresu lokalu | Ulica adresu lokalu"
+  },
+  {
+   "level": "blad",
+   "text": "29630: nowe kolumny: Województwo adresu lokalu | Powiat adresu lokalu | Gmina adresu lokalu | Miejscowość adresu lokalu | Ulica adresu lokalu"
+  },
+  {
+   "level": "blad",
+   "text": "29390: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "28333: nowe kolumny: Nr Wpisu Do CEi DG | Adres Email | Adres WWW | Kontakt Nabywcy | Wojewodztwo Inwestycji"
+  },
+  {
+   "level": "blad",
+   "text": "27262: nowe kolumny: inwestycja | link"
+  },
+  {
+   "level": "blad",
+   "text": "26857: nowe kolumny: nazwa"
+  },
+  {
+   "level": "blad",
+   "text": "25840: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "25790: nowe kolumny: Adres strony internetowej  | Metraż mieszkania [m2] | Balkon w mieszkaniu [szt.] | Zewnętrzne miejsce postojowe | Garaż [m2] /cena [zł] cena zawiera 8% VAT."
+  },
+  {
+   "level": "blad",
+   "text": "25797: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "25375: brak kolumn: city, priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "23162: nowe kolumny: Cena za metr kwadratowy [zł]"
+  },
+  {
+   "level": "blad",
+   "text": "23048: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "22587: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "21914: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "34626: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "15992: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "10553: nowe kolumny: Nr REGGON | Udział w gruncie cena [zł] | Wykończenie cena/m2 [zł] | Wykończenie cena [zł]"
+  },
+  {
+   "level": "blad",
+   "text": "10559: nowe kolumny: Nr REGGON | Udział w gruncie cena [zł] | Wykończenie cena/m2 [zł] | Wykończenie cena [zł]"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10791: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":16,\"brak ceny za m²\":6,\"powierzchnia poza zakresem\":7}"
+  },
+  {
+   "level": "blad",
+   "text": "24305: brak kolumn: priceM2"
+  },
+  {
+   "level": "blad",
+   "text": "43122: nowe kolumny: Adres strony internetowej | Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy oraz cenę i świadczenia pieniężne, o których mowa w art. 19a ust. 1 pkt 2 i 3 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6973: odrzucone wiersze: {\"brak ceny za m²\":1,\"brak dewelopera lub miejscowości\":84}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8696: odrzucone wiersze: {\"brak dewelopera lub miejscowości\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "12447: odrzucone wiersze: {\"brak numeru lokalu\":55,\"brak ceny za m²\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11795: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":11,\"brak dewelopera lub miejscowości\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22402: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "18200: odrzucone wiersze: {\"brak ceny za m²\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "23251: odrzucone wiersze: {\"brak numeru lokalu\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5133: odrzucone wiersze: {\"brak numeru lokalu\":47}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5146: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":49}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5009: odrzucone wiersze: {\"brak numeru lokalu\":89}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5302: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":10}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5275: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":36,\"cena całkowita poza zakresem\":12}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5502: odrzucone wiersze: {\"brak numeru lokalu\":116}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5494: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":13,\"cena całkowita poza zakresem\":9,\"powierzchnia poza zakresem\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5650: odrzucone wiersze: {\"brak numeru lokalu\":25,\"brak dewelopera lub miejscowości\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5722: odrzucone wiersze: {\"brak numeru lokalu\":15}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5709: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":27}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5733: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5740: odrzucone wiersze: {\"brak numeru lokalu\":6}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5810: odrzucone wiersze: {\"brak numeru lokalu\":52}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5873: odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5874: odrzucone wiersze: {\"cena całkowita poza zakresem\":12,\"nie lokal mieszkalny (parking, komórka, usługi)\":28}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5901: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":20,\"cena całkowita poza zakresem\":26}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5902: odrzucone wiersze: {\"cena całkowita poza zakresem\":26,\"nie lokal mieszkalny (parking, komórka, usługi)\":54}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5903: odrzucone wiersze: {\"cena całkowita poza zakresem\":41,\"nie lokal mieszkalny (parking, komórka, usługi)\":56}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5907: odrzucone wiersze: {\"cena całkowita poza zakresem\":16,\"nie lokal mieszkalny (parking, komórka, usługi)\":26}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5905: odrzucone wiersze: {\"cena całkowita poza zakresem\":60,\"nie lokal mieszkalny (parking, komórka, usługi)\":29}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "5912: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":25}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6089: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":6}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6138: odrzucone wiersze: {\"brak dewelopera lub miejscowości\":15}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6199: odrzucone wiersze: {\"brak numeru lokalu\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6200: odrzucone wiersze: {\"brak numeru lokalu\":125}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6198: odrzucone wiersze: {\"brak numeru lokalu\":19}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6202: odrzucone wiersze: {\"brak numeru lokalu\":12}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6218: odrzucone wiersze: {\"brak numeru lokalu\":7}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6239: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":127}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6243: odrzucone wiersze: {\"cena całkowita poza zakresem\":8}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6262: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":40}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6268: odrzucone wiersze: {\"brak dewelopera lub miejscowości\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6203: odrzucone wiersze: {\"brak numeru lokalu\":219}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6290: odrzucone wiersze: {\"brak numeru lokalu\":162}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6338: odrzucone wiersze: {\"brak numeru lokalu\":1,\"nie lokal mieszkalny (parking, komórka, usługi)\":3}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6346: odrzucone wiersze: {\"brak numeru lokalu\":16}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6406: odrzucone wiersze: {\"brak ceny za m²\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6289: odrzucone wiersze: {\"brak numeru lokalu\":149}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6413: odrzucone wiersze: {\"brak numeru lokalu\":14}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6414: odrzucone wiersze: {\"brak numeru lokalu\":13}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6417: odrzucone wiersze: {\"brak numeru lokalu\":84}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6416: odrzucone wiersze: {\"brak numeru lokalu\":37}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6418: odrzucone wiersze: {\"brak numeru lokalu\":64}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6551: odrzucone wiersze: {\"brak numeru lokalu\":9}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6553: odrzucone wiersze: {\"brak numeru lokalu\":65}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6567: odrzucone wiersze: {\"brak ceny za m²\":8,\"cena za m² poza zakresem\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6572: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":95}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6573: odrzucone wiersze: {\"brak ceny za m²\":3,\"brak numeru lokalu\":7}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6587: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":7}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6623: odrzucone wiersze: {\"brak numeru lokalu\":19}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6657: odrzucone wiersze: {\"brak numeru lokalu\":22}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6663: odrzucone wiersze: {\"cena za m² poza zakresem\":1,\"brak numeru lokalu\":9}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6658: odrzucone wiersze: {\"brak numeru lokalu\":18}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6739: odrzucone wiersze: {\"brak numeru lokalu\":55}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6744: odrzucone wiersze: {\"brak numeru lokalu\":26}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6746: odrzucone wiersze: {\"brak numeru lokalu\":47}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6956: odrzucone wiersze: {\"brak dewelopera lub miejscowości\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7029: odrzucone wiersze: {\"brak numeru lokalu\":6}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6963: odrzucone wiersze: {\"brak numeru lokalu\":136}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7383: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":31}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7365: odrzucone wiersze: {\"brak numeru lokalu\":62}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7553: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7423: odrzucone wiersze: {\"brak numeru lokalu\":83}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7554: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":15}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7563: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":14}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7559: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":40}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7567: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":11}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7558: odrzucone wiersze: {\"cena całkowita poza zakresem\":43,\"nie lokal mieszkalny (parking, komórka, usługi)\":127}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7562: odrzucone wiersze: {\"cena za m² poza zakresem\":20,\"cena całkowita poza zakresem\":45,\"nie lokal mieszkalny (parking, komórka, usługi)\":189}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7561: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":260}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7569: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7568: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":63}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7570: odrzucone wiersze: {\"cena całkowita poza zakresem\":4,\"nie lokal mieszkalny (parking, komórka, usługi)\":46}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7682: odrzucone wiersze: {\"brak numeru lokalu\":60}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7892: odrzucone wiersze: {\"brak numeru lokalu\":49}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7911: odrzucone wiersze: {\"brak numeru lokalu\":60}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8290: odrzucone wiersze: {\"brak numeru lokalu\":16}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "7641: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":151}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8318: odrzucone wiersze: {\"brak numeru lokalu\":7}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8381: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8639: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8597: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":487}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8615: odrzucone wiersze: {\"brak numeru lokalu\":85}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8721: odrzucone wiersze: {\"brak numeru lokalu\":11}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8824: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":6,\"brak numeru lokalu\":149}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "8881: odrzucone wiersze: {\"brak ceny za m²\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9077: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":10}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9073: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":96}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9328: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":91}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9435: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":18}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9504: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9482: odrzucone wiersze: {\"brak numeru lokalu\":46}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9517: odrzucone wiersze: {\"brak numeru lokalu\":23}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9665: odrzucone wiersze: {\"brak numeru lokalu\":89}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9700: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":39}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9717: odrzucone wiersze: {\"brak numeru lokalu\":73}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9776: odrzucone wiersze: {\"brak ceny za m²\":8}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10078: odrzucone wiersze: {\"brak ceny za m²\":3,\"brak numeru lokalu\":37}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10077: odrzucone wiersze: {\"brak numeru lokalu\":1086}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10209: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":94}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10237: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":82}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10310: odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10367: odrzucone wiersze: {\"brak numeru lokalu\":31}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10373: odrzucone wiersze: {\"brak numeru lokalu\":77}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10408: odrzucone wiersze: {\"brak numeru lokalu\":41}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10428: odrzucone wiersze: {\"brak numeru lokalu\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10426: odrzucone wiersze: {\"brak numeru lokalu\":18}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10527: odrzucone wiersze: {\"brak numeru lokalu\":23}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10546: odrzucone wiersze: {\"brak numeru lokalu\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10544: odrzucone wiersze: {\"brak numeru lokalu\":262}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10552: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":22}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10549: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":94}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10558: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10554: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":32}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10561: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":8}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10551: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":100}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10562: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":72}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10563: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":63}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10566: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":43}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10556: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":42}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10731: odrzucone wiersze: {\"brak numeru lokalu\":7,\"brak ceny za m²\":21}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10762: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":6,\"brak numeru lokalu\":26}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10792: odrzucone wiersze: {\"brak ceny za m²\":84,\"brak numeru lokalu\":85}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10822: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10824: odrzucone wiersze: {\"brak ceny za m²\":10,\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10829: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":18}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10890: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":4}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10889: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":156,\"cena całkowita poza zakresem\":14,\"powierzchnia poza zakresem\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10891: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":7}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10908: odrzucone wiersze: {\"brak ceny za m²\":8}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11076: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":102}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11130: odrzucone wiersze: {\"brak numeru lokalu\":150}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11152: odrzucone wiersze: {\"brak numeru lokalu\":3}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11391: odrzucone wiersze: {\"brak numeru lokalu\":40}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11438: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":4,\"brak numeru lokalu\":73}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11879: odrzucone wiersze: {\"brak numeru lokalu\":21}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11928: odrzucone wiersze: {\"brak numeru lokalu\":86}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "12253: odrzucone wiersze: {\"brak numeru lokalu\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "12725: odrzucone wiersze: {\"brak ceny za m²\":24,\"brak numeru lokalu\":12}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "12741: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":58}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13157: odrzucone wiersze: {\"brak numeru lokalu\":3}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13296: odrzucone wiersze: {\"brak numeru lokalu\":84}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13297: odrzucone wiersze: {\"brak numeru lokalu\":91}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13299: odrzucone wiersze: {\"brak numeru lokalu\":252}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13302: odrzucone wiersze: {\"brak numeru lokalu\":81,\"cena za m² poza zakresem\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13365: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":62}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13298: odrzucone wiersze: {\"cena za m² poza zakresem\":5,\"brak numeru lokalu\":227}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13599: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":10}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13765: odrzucone wiersze: {\"brak numeru lokalu\":11}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13944: odrzucone wiersze: {\"brak numeru lokalu\":194}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "14664: odrzucone wiersze: {\"brak numeru lokalu\":12}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "14861: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":94}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "14907: odrzucone wiersze: {\"brak numeru lokalu\":65}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15150: odrzucone wiersze: {\"brak ceny za m²\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15153: odrzucone wiersze: {\"brak ceny za m²\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15038: odrzucone wiersze: {\"brak ceny za m²\":34,\"brak numeru lokalu\":113}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15318: odrzucone wiersze: {\"brak numeru lokalu\":37}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15325: odrzucone wiersze: {\"brak numeru lokalu\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15350: odrzucone wiersze: {\"cena całkowita poza zakresem\":3,\"powierzchnia poza zakresem\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15335: odrzucone wiersze: {\"brak numeru lokalu\":66}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15650: odrzucone wiersze: {\"cena za m² poza zakresem\":10,\"cena całkowita poza zakresem\":56}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15654: odrzucone wiersze: {\"brak ceny za m²\":2,\"cena całkowita poza zakresem\":11,\"nie lokal mieszkalny (parking, komórka, usługi)\":16}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15811: odrzucone wiersze: {\"brak numeru lokalu\":106}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15691: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":57}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15968: odrzucone wiersze: {\"brak numeru lokalu\":116}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "16058: odrzucone wiersze: {\"brak numeru lokalu\":246}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "16217: odrzucone wiersze: {\"powierzchnia poza zakresem\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "16658: odrzucone wiersze: {\"brak numeru lokalu\":21}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "16896: odrzucone wiersze: {\"brak numeru lokalu\":35}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "16899: odrzucone wiersze: {\"brak ceny za m²\":1,\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "17343: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":91}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "17369: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":49}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "17415: odrzucone wiersze: {\"brak numeru lokalu\":18}"
+  },
+  {
+   "level": "informacja",
+   "text": "1180 cenników nie aktualizowano od ponad 7 dni."
+  }
+ ]
+}

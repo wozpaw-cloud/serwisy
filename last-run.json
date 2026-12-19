@@ -1,0 +1,1849 @@
+{
+ "files": 3019,
+ "ok": 1630,
+ "warnings": 1010,
+ "rejected": 379,
+ "skipped": 0,
+ "newUnits": 45,
+ "priceChanges": 259,
+ "problemCount": 2545,
+ "problemReasons": {
+  "blad: plik nie jest cennikiem (obraz albo PDF)": 403,
+  "blad: plik XML dewelopera: fetch failed": 210,
+  "blad: stary format Excel (.xls) nie jest obsługiwany": 204,
+  "blad: fetch failed": 177,
+  "odrzucony: brak kolumn: city, unitRef, priceM2": 92,
+  "odrzucony: brak kolumn: city": 72,
+  "odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pr": 55,
+  "odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Iden": 52,
+  "blad: HTTP 404 przy pobieraniu": 41,
+  "blad: plik XML dewelopera: HTTP 404 przy pobieraniu": 37,
+  "blad: plik XML dewelopera: HTTP 403 przy pobieraniu": 31,
+  "odrzucony: brak kolumn: unitRef": 29,
+  "blad: plik XML dewelopera: HTTP 429 przy pobieraniu": 28,
+  "odrzucony: brak kolumn: city, unitRef": 16,
+  "odrzucony: brak opisu": 14,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":14}": 14,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":7}": 12,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":16}": 12,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":19}": 11,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":5}": 11,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":2}": 11,
+  "odrzucony: brak kolumn: city, priceM2": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":1}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":13}": 10,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":3}": 10,
+  "odrzucony: brak kolumn: priceM2": 9,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":4}": 9,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":11}": 9,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":40}": 9,
+  "ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":5}": 8
+ },
+ "problems": [
+  {
+   "datasetId": "5042",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "5096",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "5399",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "5562",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "5645",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "5664",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "5714",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "5755",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "5756",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "5758",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "5759",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "5813",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "5820",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "5846",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "5923",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "5974",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "6045",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "6072",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "6281",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "6285",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "6366",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "6466",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "datasetId": "6525",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "6598",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "7013",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "7044",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "7785",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "8155",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Cena miejsca parkingowego brutto | Zmiana ceny (data) | Zmiana ceny brutto | Strona internetowa dewelopera"
+  },
+  {
+   "datasetId": "8147",
+   "date": "2026-12-20",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "8377",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "8378",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "8380",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "8714",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "8772",
+   "date": "2026-12-17",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Naniższa cena z ostatnich 30 dni | Pow. działki | stan prawny | STANDARD"
+  },
+  {
+   "datasetId": "8752",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "8862",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "8864",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Nr wpisu do CEi DG | Ceny ofertowe za dzień"
+  },
+  {
+   "datasetId": "8985",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "9135",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city"
+  },
+  {
+   "datasetId": "9624",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Adres strony internetowej | Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy oraz cenę i świadczenia pieniężne, o których mowa w art. 19a ust. 1 pkt 2 i 3 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  },
+  {
+   "datasetId": "9585",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "9970",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "10215",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "10220",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "10456",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego"
+  },
+  {
+   "datasetId": "10796",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "11223",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: nazwa"
+  },
+  {
+   "datasetId": "11224",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "13050",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "13771",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Dodatkowe lokalizacje | Metraż [m2] | Cena pełna [PLN] | Rodzaj części | Oznaczenie części"
+  },
+  {
+   "datasetId": "13950",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "14108",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "14809",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "14976",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "15015",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "15016",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "15021",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "15102",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef, priceM2"
+  },
+  {
+   "datasetId": "15362",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "16110",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: L.p. | Cena brutto lokalu uwzględniająca cenę lokalu stanowiącą iloczyn powierzchni oraz metrażu i innych składowych ceny, o których mowa w art. 19a ust. 1 pkt 1), 2) lub 3)"
+  },
+  {
+   "datasetId": "16307",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "16789",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "18226",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: inwestycja | link"
+  },
+  {
+   "datasetId": "20016",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "20121",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Nr REGGON | Udział w gruncie cena [zł] | Wykończenie cena/m2 [zł] | Wykończenie cena [zł]"
+  },
+  {
+   "datasetId": "21866",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Lp. | Pełna własność/Udziały ze wskazaniem | Cena netto  | Całkowita cena netto  | Całkowita cena brutto"
+  },
+  {
+   "datasetId": "22134",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "22266",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "44838",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "44647",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "44733",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "44408",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, unitRef"
+  },
+  {
+   "datasetId": "44405",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "44151",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "44152",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "44150",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "44149",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "44078",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef"
+  },
+  {
+   "datasetId": "43124",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Adres strony internetowej | Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy oraz cenę i świadczenia pieniężne, o których mowa w art. 19a ust. 1 pkt 2 i 3 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  },
+  {
+   "datasetId": "42947",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Dystrybutorzy | Adres_email | Adres_strony_www"
+  },
+  {
+   "datasetId": "42899",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Dystrybutorzy | Adres_email | Adres_strony_www"
+  },
+  {
+   "datasetId": "41756",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "41466",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: unitRef, priceM2"
+  },
+  {
+   "datasetId": "40408",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "39949",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "39719",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "37648",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "36976",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "35565",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "35251",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "35142",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "datasetId": "34996",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny:  dom jednorodzinny |  będących przedmiotem umowy zł |  będących przedmiotem umowy |  o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali |  o których mowa w art. 2 ust. 4 ustawy z dnia 24 czerwca 1994 r. o własności lokali"
+  },
+  {
+   "datasetId": "33995",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Województwo adresu lokalu | Powiat adresu lokalu | Gmina adresu lokalu | Miejscowość adresu lokalu | Ulica adresu lokalu"
+  },
+  {
+   "datasetId": "33881",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "33380",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "32556",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "31807",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Adres e-mail | Strona WWW dewelopera | Ulica inwestycji | Nr nieruchomości (inwestycja) | Kod pocztowy (inwestycja)"
+  },
+  {
+   "datasetId": "30384",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: kod_lokalu | kraj | url_inwestycji | zrodlo_danych"
+  },
+  {
+   "datasetId": "29886",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Adres strony internetowej | Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy oraz cenę i świadczenia pieniężne, o których mowa w art. 19a ust. 1 pkt 2 i 3 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  },
+  {
+   "datasetId": "29655",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Województwo adresu lokalu | Powiat adresu lokalu | Gmina adresu lokalu | Miejscowość adresu lokalu | Ulica adresu lokalu"
+  },
+  {
+   "datasetId": "29630",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Województwo adresu lokalu | Powiat adresu lokalu | Gmina adresu lokalu | Miejscowość adresu lokalu | Ulica adresu lokalu"
+  },
+  {
+   "datasetId": "29390",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "28333",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Nr Wpisu Do CEi DG | Adres Email | Adres WWW | Kontakt Nabywcy | Wojewodztwo Inwestycji"
+  },
+  {
+   "datasetId": "27262",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: inwestycja | link"
+  },
+  {
+   "datasetId": "26857",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: nazwa"
+  },
+  {
+   "datasetId": "25840",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "25790",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Adres strony internetowej  | Metraż mieszkania [m2] | Balkon w mieszkaniu [szt.] | Zewnętrzne miejsce postojowe | Garaż [m2] /cena [zł] cena zawiera 8% VAT."
+  },
+  {
+   "datasetId": "25797",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "25375",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: city, priceM2"
+  },
+  {
+   "datasetId": "23162",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Cena za metr kwadratowy [zł]"
+  },
+  {
+   "datasetId": "23048",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "22587",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "21914",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "34626",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "15992",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": null
+  },
+  {
+   "datasetId": "10553",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Nr REGGON | Udział w gruncie cena [zł] | Wykończenie cena/m2 [zł] | Wykończenie cena [zł]"
+  },
+  {
+   "datasetId": "10559",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Nr REGGON | Udział w gruncie cena [zł] | Wykończenie cena/m2 [zł] | Wykończenie cena [zł]"
+  },
+  {
+   "datasetId": "10791",
+   "date": "2026-12-20",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":16,\"brak ceny za m²\":6,\"powierzchnia poza zakresem\":7}"
+  },
+  {
+   "datasetId": "24305",
+   "date": "2026-12-18",
+   "status": "odrzucony",
+   "note": "brak kolumn: priceM2"
+  },
+  {
+   "datasetId": "43122",
+   "date": "2026-12-19",
+   "status": "odrzucony",
+   "note": "nowe kolumny: Adres strony internetowej | Cena lokalu mieszkalnego albo domu jednorodzinnego, obejmująca łączną cenę całej nieruchomości albo jej części będącej przedmiotem umowy oraz cenę i świadczenia pieniężne, o których mowa w art. 19a ust. 1 pkt 2 i 3 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym"
+  },
+  {
+   "datasetId": "6973",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":1,\"brak dewelopera lub miejscowości\":84}"
+  },
+  {
+   "datasetId": "8696",
+   "date": "2026-12-20",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak dewelopera lub miejscowości\":1}"
+  },
+  {
+   "datasetId": "12447",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":55,\"brak ceny za m²\":1}"
+  },
+  {
+   "datasetId": "11795",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":11,\"brak dewelopera lub miejscowości\":1}"
+  },
+  {
+   "datasetId": "22402",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":5}"
+  },
+  {
+   "datasetId": "18200",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":5}"
+  },
+  {
+   "datasetId": "23251",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":1}"
+  },
+  {
+   "datasetId": "5133",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":47}"
+  },
+  {
+   "datasetId": "5146",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":49}"
+  },
+  {
+   "datasetId": "5009",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":89}"
+  },
+  {
+   "datasetId": "5302",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":10}"
+  },
+  {
+   "datasetId": "5275",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":36,\"cena całkowita poza zakresem\":12}"
+  },
+  {
+   "datasetId": "5502",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":116}"
+  },
+  {
+   "datasetId": "5494",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":13,\"cena całkowita poza zakresem\":9,\"powierzchnia poza zakresem\":2}"
+  },
+  {
+   "datasetId": "5650",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":25,\"brak dewelopera lub miejscowości\":1}"
+  },
+  {
+   "datasetId": "5722",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":15}"
+  },
+  {
+   "datasetId": "5709",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":27}"
+  },
+  {
+   "datasetId": "5733",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":5}"
+  },
+  {
+   "datasetId": "5740",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":6}"
+  },
+  {
+   "datasetId": "5810",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":52}"
+  },
+  {
+   "datasetId": "5873",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "datasetId": "5874",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":12,\"nie lokal mieszkalny (parking, komórka, usługi)\":28}"
+  },
+  {
+   "datasetId": "5901",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":20,\"cena całkowita poza zakresem\":26}"
+  },
+  {
+   "datasetId": "5902",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":26,\"nie lokal mieszkalny (parking, komórka, usługi)\":54}"
+  },
+  {
+   "datasetId": "5903",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":41,\"nie lokal mieszkalny (parking, komórka, usługi)\":56}"
+  },
+  {
+   "datasetId": "5907",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":16,\"nie lokal mieszkalny (parking, komórka, usługi)\":26}"
+  },
+  {
+   "datasetId": "5905",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":60,\"nie lokal mieszkalny (parking, komórka, usługi)\":29}"
+  },
+  {
+   "datasetId": "5912",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":25}"
+  },
+  {
+   "datasetId": "6089",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":6}"
+  },
+  {
+   "datasetId": "6138",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak dewelopera lub miejscowości\":15}"
+  },
+  {
+   "datasetId": "6199",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":1}"
+  },
+  {
+   "datasetId": "6200",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":125}"
+  },
+  {
+   "datasetId": "6198",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":19}"
+  },
+  {
+   "datasetId": "6202",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":12}"
+  },
+  {
+   "datasetId": "6218",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":7}"
+  },
+  {
+   "datasetId": "6239",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":127}"
+  },
+  {
+   "datasetId": "6243",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":8}"
+  },
+  {
+   "datasetId": "6262",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":40}"
+  },
+  {
+   "datasetId": "6268",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak dewelopera lub miejscowości\":5}"
+  },
+  {
+   "datasetId": "6203",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":219}"
+  },
+  {
+   "datasetId": "6290",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":162}"
+  },
+  {
+   "datasetId": "6338",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":1,\"nie lokal mieszkalny (parking, komórka, usługi)\":3}"
+  },
+  {
+   "datasetId": "6346",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":16}"
+  },
+  {
+   "datasetId": "6406",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":1}"
+  },
+  {
+   "datasetId": "6289",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":149}"
+  },
+  {
+   "datasetId": "6413",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":14}"
+  },
+  {
+   "datasetId": "6414",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":13}"
+  },
+  {
+   "datasetId": "6417",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":84}"
+  },
+  {
+   "datasetId": "6416",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":37}"
+  },
+  {
+   "datasetId": "6418",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":64}"
+  },
+  {
+   "datasetId": "6551",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":9}"
+  },
+  {
+   "datasetId": "6553",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":65}"
+  },
+  {
+   "datasetId": "6567",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":8,\"cena za m² poza zakresem\":2}"
+  },
+  {
+   "datasetId": "6572",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":95}"
+  },
+  {
+   "datasetId": "6573",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":3,\"brak numeru lokalu\":7}"
+  },
+  {
+   "datasetId": "6587",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":7}"
+  },
+  {
+   "datasetId": "6623",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":19}"
+  },
+  {
+   "datasetId": "6657",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":22}"
+  },
+  {
+   "datasetId": "6663",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena za m² poza zakresem\":1,\"brak numeru lokalu\":9}"
+  },
+  {
+   "datasetId": "6658",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":18}"
+  },
+  {
+   "datasetId": "6739",
+   "date": "2026-12-20",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":55}"
+  },
+  {
+   "datasetId": "6744",
+   "date": "2026-12-20",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":26}"
+  },
+  {
+   "datasetId": "6746",
+   "date": "2026-12-20",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":47}"
+  },
+  {
+   "datasetId": "6956",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak dewelopera lub miejscowości\":1}"
+  },
+  {
+   "datasetId": "7029",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":6}"
+  },
+  {
+   "datasetId": "6963",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":136}"
+  },
+  {
+   "datasetId": "7383",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":31}"
+  },
+  {
+   "datasetId": "7365",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":62}"
+  },
+  {
+   "datasetId": "7553",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":2}"
+  },
+  {
+   "datasetId": "7423",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":83}"
+  },
+  {
+   "datasetId": "7554",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":15}"
+  },
+  {
+   "datasetId": "7563",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":14}"
+  },
+  {
+   "datasetId": "7559",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":40}"
+  },
+  {
+   "datasetId": "7567",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":11}"
+  },
+  {
+   "datasetId": "7558",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":43,\"nie lokal mieszkalny (parking, komórka, usługi)\":127}"
+  },
+  {
+   "datasetId": "7562",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena za m² poza zakresem\":20,\"cena całkowita poza zakresem\":45,\"nie lokal mieszkalny (parking, komórka, usługi)\":189}"
+  },
+  {
+   "datasetId": "7561",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":260}"
+  },
+  {
+   "datasetId": "7569",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "datasetId": "7568",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":63}"
+  },
+  {
+   "datasetId": "7570",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":4,\"nie lokal mieszkalny (parking, komórka, usługi)\":46}"
+  },
+  {
+   "datasetId": "7682",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":60}"
+  },
+  {
+   "datasetId": "7892",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":49}"
+  },
+  {
+   "datasetId": "7911",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":60}"
+  },
+  {
+   "datasetId": "8290",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":16}"
+  },
+  {
+   "datasetId": "7641",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":151}"
+  },
+  {
+   "datasetId": "8318",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":7}"
+  },
+  {
+   "datasetId": "8381",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "datasetId": "8639",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "datasetId": "8597",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":487}"
+  },
+  {
+   "datasetId": "8615",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":85}"
+  },
+  {
+   "datasetId": "8721",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":11}"
+  },
+  {
+   "datasetId": "8824",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":6,\"brak numeru lokalu\":149}"
+  },
+  {
+   "datasetId": "8881",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":5}"
+  },
+  {
+   "datasetId": "9077",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":10}"
+  },
+  {
+   "datasetId": "9073",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":96}"
+  },
+  {
+   "datasetId": "9328",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":91}"
+  },
+  {
+   "datasetId": "9435",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":18}"
+  },
+  {
+   "datasetId": "9504",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":5}"
+  },
+  {
+   "datasetId": "9482",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":46}"
+  },
+  {
+   "datasetId": "9517",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":23}"
+  },
+  {
+   "datasetId": "9665",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":89}"
+  },
+  {
+   "datasetId": "9700",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":39}"
+  },
+  {
+   "datasetId": "9717",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":73}"
+  },
+  {
+   "datasetId": "9776",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":8}"
+  },
+  {
+   "datasetId": "10078",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":3,\"brak numeru lokalu\":37}"
+  },
+  {
+   "datasetId": "10077",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":1086}"
+  },
+  {
+   "datasetId": "10209",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":94}"
+  },
+  {
+   "datasetId": "10237",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":82}"
+  },
+  {
+   "datasetId": "10310",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "datasetId": "10367",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":31}"
+  },
+  {
+   "datasetId": "10373",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":77}"
+  },
+  {
+   "datasetId": "10408",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":41}"
+  },
+  {
+   "datasetId": "10428",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":5}"
+  },
+  {
+   "datasetId": "10426",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":18}"
+  },
+  {
+   "datasetId": "10527",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":23}"
+  },
+  {
+   "datasetId": "10546",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":5}"
+  },
+  {
+   "datasetId": "10544",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":262}"
+  },
+  {
+   "datasetId": "10552",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":22}"
+  },
+  {
+   "datasetId": "10549",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":94}"
+  },
+  {
+   "datasetId": "10558",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "datasetId": "10554",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":32}"
+  },
+  {
+   "datasetId": "10561",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":8}"
+  },
+  {
+   "datasetId": "10551",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":100}"
+  },
+  {
+   "datasetId": "10562",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":72}"
+  },
+  {
+   "datasetId": "10563",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":63}"
+  },
+  {
+   "datasetId": "10566",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":43}"
+  },
+  {
+   "datasetId": "10556",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":42}"
+  },
+  {
+   "datasetId": "10731",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":7,\"brak ceny za m²\":21}"
+  },
+  {
+   "datasetId": "10762",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":6,\"brak numeru lokalu\":26}"
+  },
+  {
+   "datasetId": "10792",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":84,\"brak numeru lokalu\":85}"
+  },
+  {
+   "datasetId": "10822",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":2}"
+  },
+  {
+   "datasetId": "10824",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":10,\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "datasetId": "10829",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":18}"
+  },
+  {
+   "datasetId": "10890",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":4}"
+  },
+  {
+   "datasetId": "10889",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":156,\"cena całkowita poza zakresem\":14,\"powierzchnia poza zakresem\":1}"
+  },
+  {
+   "datasetId": "10891",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":7}"
+  },
+  {
+   "datasetId": "10908",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":8}"
+  },
+  {
+   "datasetId": "11076",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":102}"
+  },
+  {
+   "datasetId": "11130",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":150}"
+  },
+  {
+   "datasetId": "11152",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":3}"
+  },
+  {
+   "datasetId": "11391",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":40}"
+  },
+  {
+   "datasetId": "11438",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":4,\"brak numeru lokalu\":73}"
+  },
+  {
+   "datasetId": "11879",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":21}"
+  },
+  {
+   "datasetId": "11928",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":86}"
+  },
+  {
+   "datasetId": "12253",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":5}"
+  },
+  {
+   "datasetId": "12725",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":24,\"brak numeru lokalu\":12}"
+  },
+  {
+   "datasetId": "12741",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":58}"
+  },
+  {
+   "datasetId": "13157",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":3}"
+  },
+  {
+   "datasetId": "13296",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":84}"
+  },
+  {
+   "datasetId": "13297",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":91}"
+  },
+  {
+   "datasetId": "13299",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":252}"
+  },
+  {
+   "datasetId": "13302",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":81,\"cena za m² poza zakresem\":2}"
+  },
+  {
+   "datasetId": "13365",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":62}"
+  },
+  {
+   "datasetId": "13298",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena za m² poza zakresem\":5,\"brak numeru lokalu\":227}"
+  },
+  {
+   "datasetId": "13599",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":10}"
+  },
+  {
+   "datasetId": "13765",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":11}"
+  },
+  {
+   "datasetId": "13944",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":194}"
+  },
+  {
+   "datasetId": "14664",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":12}"
+  },
+  {
+   "datasetId": "14861",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":94}"
+  },
+  {
+   "datasetId": "14907",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":65}"
+  },
+  {
+   "datasetId": "15150",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":2}"
+  },
+  {
+   "datasetId": "15153",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":2}"
+  },
+  {
+   "datasetId": "15038",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":34,\"brak numeru lokalu\":113}"
+  },
+  {
+   "datasetId": "15318",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":37}"
+  },
+  {
+   "datasetId": "15325",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":2}"
+  },
+  {
+   "datasetId": "15350",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena całkowita poza zakresem\":3,\"powierzchnia poza zakresem\":5}"
+  },
+  {
+   "datasetId": "15335",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":66}"
+  },
+  {
+   "datasetId": "15650",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"cena za m² poza zakresem\":10,\"cena całkowita poza zakresem\":56}"
+  },
+  {
+   "datasetId": "15654",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":2,\"cena całkowita poza zakresem\":11,\"nie lokal mieszkalny (parking, komórka, usługi)\":16}"
+  },
+  {
+   "datasetId": "15811",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":106}"
+  },
+  {
+   "datasetId": "15691",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":57}"
+  },
+  {
+   "datasetId": "15968",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":116}"
+  },
+  {
+   "datasetId": "16058",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":246}"
+  },
+  {
+   "datasetId": "16217",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"powierzchnia poza zakresem\":1}"
+  },
+  {
+   "datasetId": "16658",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":21}"
+  },
+  {
+   "datasetId": "16896",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":35}"
+  },
+  {
+   "datasetId": "16899",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak ceny za m²\":1,\"nie lokal mieszkalny (parking, komórka, usługi)\":1}"
+  },
+  {
+   "datasetId": "17343",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":91}"
+  },
+  {
+   "datasetId": "17369",
+   "date": "2026-12-19",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":49}"
+  },
+  {
+   "datasetId": "17415",
+   "date": "2026-12-18",
+   "status": "ostrzezenie",
+   "note": "odrzucone wiersze: {\"brak numeru lokalu\":18}"
+  }
+ ],
+ "asOf": "2026-12-19",
+ "unitsInOffer": 174370,
+ "previousUnitsInOffer": 135767,
+ "staleDatasets": 1180,
+ "status": "ok"
+}
