@@ -1,0 +1,80 @@
+{
+ "files": 0,
+ "ok": 0,
+ "warnings": 0,
+ "rejected": 0,
+ "skipped": 0,
+ "newUnits": 0,
+ "priceChanges": 0,
+ "problemCount": 2792,
+ "problemReasons": {
+  "blad: fetch failed": 2792
+ },
+ "problems": [
+  {
+   "datasetId": "4899",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4965",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4956",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4947",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4944",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4929",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4928",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4927",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4970",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  },
+  {
+   "datasetId": "4998",
+   "date": null,
+   "status": "blad",
+   "note": "fetch failed"
+  }
+ ],
+ "asOf": "2026-12-23",
+ "unitsInOffer": 174227,
+ "previousUnitsInOffer": 174124,
+ "staleDatasets": 1211,
+ "status": "ok"
+}

@@ -1,0 +1,53 @@
+{
+ "generated": "2026-12-26T15:08:13.337Z",
+ "alarms": [
+  {
+   "level": "informacja",
+   "text": "2792 × blad: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4899: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4965: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4956: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4947: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4944: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4929: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4928: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4927: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4970: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "4998: fetch failed"
+  },
+  {
+   "level": "informacja",
+   "text": "1211 cenników nie aktualizowano od ponad 7 dni."
+  }
+ ]
+}

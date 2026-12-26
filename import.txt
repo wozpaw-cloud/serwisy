@@ -1,0 +1,60 @@
+import: 2041 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2041
+import: 2057 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2057
+import: 2073 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2073
+import: 2089 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2089
+import: 2105 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2105
+import: 2121 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2121
+import: 2137 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2137
+import: 2153 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2153
+import: 2169 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2169
+import: 2185 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2185
+import: 2201 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2201
+import: 2217 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2217
+import: 2233 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2233
+import: 2249 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2249
+import: 2265 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2265
+import: 2281 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2281
+import: 2297 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2297
+import: 2313 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2313
+import: 2329 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2329
+import: 2345 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2345
+import: 2361 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2361
+import: 2377 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2377
+import: 2393 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2393
+import: 2409 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2409
+import: 2425 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2425
+import: 2441 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2441
+import: 2457 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2457
+import: 2473 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2473
+import: 2489 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2489
+import: 2505 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2505
+import: 2521 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2521
+import: 2537 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2537
+import: 2553 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2553
+import: 2569 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2569
+import: 2585 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2585
+import: 2601 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2601
+import: 2617 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2617
+import: 2633 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2633
+import: 2649 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2649
+import: 2665 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2665
+import: 2681 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2681
+import: 2697 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2697
+import: 2713 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2713
+import: 2729 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2729
+import: 2745 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2745
+import: 2761 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2761
+import: 2777 z 19846 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 2777
+import: sprawdzono 2792 zbiorów, nowych cenników 0 (z plików XML deweloperów 0), błędów 2792, uśpionych pominiętych 9179
+import: limit czasu, pominięto 7875 zbiorów (wejdą jutro)
+{
+ "status": "ok",
+ "asOf": "2026-12-23",
+ "unitsInOffer": 174227,
+ "files": 0,
+ "problems": 2792,
+ "przyczyny": {
+  "blad: fetch failed": 2792
+ }
+}
+BŁĄD: 2792 z 2792 sprawdzonych zbiorów zakończyło się błędem (najczęściej: fetch failed). API dane.gov.pl prawdopodobnie nie działa.

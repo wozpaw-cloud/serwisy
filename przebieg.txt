@@ -1,0 +1,5 @@
+czas: 2026-12-26T15:08:28Z
+historia: success (failure = jeszcze niepełna albo błąd, szczegóły w historia.txt)
+import: failure
+rozmiar bazy: 230M
+plików serwisu: 0 (limit Cloudflare w darmowym planie: 20000)
