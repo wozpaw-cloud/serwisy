@@ -1,6 +1,6 @@
 // Plik XML dewelopera (format harwestera dane.gov.pl): wybór zbioru, dat i adresów.
 import { describe, expect, it } from 'vitest';
-import { xmlResources } from '../src/xml-source.ts';
+import { fallbackUrls, xmlResources } from '../src/xml-source.ts';
 
 const res = (date: string, url: string, status = 'published') => `
       <resource status="${status}"><extIdent>x_${date}</extIdent><url>${url}</url>
@@ -29,5 +29,29 @@ describe('xmlResources', () => {
   it('uszkodzony plik nie wywraca importu', () => {
     expect(xmlResources('<datasets><dataset>', 'A')).toEqual([]);
     expect(xmlResources('to nie jest xml', 'A')).toEqual([]);
+  });
+});
+
+describe('fallbackUrls (API niedostępne)', () => {
+  const T = '2026-12-27';
+  it('stały adres: dzisiejszy cennik pod tym samym adresem', () => {
+    expect(fallbackUrls('https://deweloperserwer.eu/dane.gov.pl/links/Jakon6.csv', T)).toEqual([{ date: T, url: 'https://deweloperserwer.eu/dane.gov.pl/links/Jakon6.csv' }]);
+  });
+  it('adres z datą: dziś, potem wczoraj', () => {
+    expect(fallbackUrls('https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna_2026-12-23.xlsx', T)).toEqual([
+      { date: '2026-12-27', url: 'https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna_2026-12-27.xlsx' },
+      { date: '2026-12-26', url: 'https://file.atal.pl/ustawa/ATAL_Spolka_Akcyjna_2026-12-26.xlsx' },
+    ]);
+    expect(fallbackUrls('https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/2d2b/prices/23-12-2026.csv', T)[0].url)
+      .toBe('https://noho.onebutton.pl/integrations/gov-pl/transparent-pricing/2d2b/prices/27-12-2026.csv');
+  });
+  it('ta sama data w dwóch zapisach: podmienia obie', () => {
+    expect(fallbackUrls('https://x.voxdeveloper.com/files/20261223-bcee1a15-5/Ceny-id-6-2026-12-23.csv', T)[0].url)
+      .toBe('https://x.voxdeveloper.com/files/20261227-bcee1a15-5/Ceny-id-6-2026-12-27.csv');
+  });
+  it('plik z wczoraj: tylko dzisiejszy; pliki w dane.gov.pl pomija', () => {
+    expect(fallbackUrls('https://a.pl/cennik_2026-12-26.csv', T).map((x) => x.date)).toEqual(['2026-12-27']);
+    expect(fallbackUrls('https://api.dane.gov.pl/resources/70754,ceny/file', T)).toEqual([]);
+    expect(fallbackUrls(null, T)).toEqual([]);
   });
 });

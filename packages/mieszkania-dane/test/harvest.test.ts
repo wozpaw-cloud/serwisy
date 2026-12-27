@@ -6,6 +6,9 @@ import { createServer, type Server } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 import { openDb } from '../src/db.ts';
+import { ingestSnapshot } from '../src/ingest.ts';
+import { readCsv, toRecords } from '../src/parse.ts';
+import { Model } from '../src/analytics.ts';
 
 const HEADERS = [
   'Nazwa dewelopera', 'Miejscowość lokalizacji przedsięwzięcia deweloperskiego',
@@ -30,6 +33,7 @@ const RESOURCES: Record<string, string[]> = {
   G: days('2026-10-01', 26),
 };
 const BROKEN = new Set(['C/2026-10-01']);
+let apiDown = false;
 const hits: string[] = [];
 let server: Server;
 let base = '';
@@ -40,6 +44,8 @@ beforeAll(async () => {
     const url = new URL(req.url ?? '/', base);
     hits.push(url.pathname + url.search);
     const json = (code: number, body: unknown) => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify(body)); };
+    if (apiDown && url.pathname.startsWith('/api/')) { req.socket.destroy(); return; }
+    if (url.pathname === '/stale/H.csv') { res.writeHead(200, { 'content-type': 'text/csv' }); return res.end(csv(12000)); }
     const m = url.pathname.match(/^\/api\/datasets\/(\w+)\/resources$/);
     if (m) {
       const perPage = Number(url.searchParams.get('per_page') ?? 20);
@@ -240,6 +246,58 @@ describe('plik XML dewelopera', () => {
     const res = await mod.harvest(db, { datasets: [g] });
     expect(res.summaries.map((s) => s.date)).toEqual(['2026-10-26']);
     expect(hits.filter((h) => h.startsWith('/xml/')).length).toBe(before);
+    vi.useRealTimers();
+  });
+});
+
+describe('API dane.gov.pl niedostępne', () => {
+  it('bierze cenniki od deweloperów: plik XML, stały adres, adres z dzisiejszą datą; dni awarii nie postarzają cenników', async () => {
+    vi.setSystemTime(new Date('2026-11-05T12:00:00Z'));
+    const gap = process.env.PRESENCE_GAP_DAYS;
+    process.env.PRESENCE_GAP_DAYS = '4';
+    const db = openDb(':memory:');
+    const parsed = () => toRecords(readCsv(csv(11000)));
+    const one = (id: string, date: string, url: string) => ingestSnapshot(db, { datasetId: id, title: `Ceny ofertowe ${id}`, date }, { ...parsed(), records: parsed().records.map((r) => ({ ...r, devName: `Dev ${id}` })) }) && db.prepare('UPDATE snapshots SET source_url = ? WHERE dataset_id = ?').run(url, id);
+    one('G', '2026-10-26', `${base}/plik/G/2026-10-26.csv`);
+    one('H', '2026-10-27', `${base}/stale/H.csv`);
+    one('J', '2026-10-28', `${base}/plik/J/2026-10-28.csv`);
+    one('K', '2026-10-28', 'https://api.dane.gov.pl/resources/1,k/file');
+    apiDown = true;
+    try {
+      const res = await mod.harvest(db, { apiFailLimit: 1, concurrency: 1, datasets: [
+        { id: 'G', title: 'Ceny ofertowe mieszkań G w 2026 r.', source: `${base}/xml/G.xml` },
+        { id: 'H', title: 'Ceny ofertowe H' }, { id: 'J', title: 'Ceny ofertowe J' }, { id: 'K', title: 'Ceny ofertowe K' },
+      ] });
+      expect(res.apiDown).toBe(true);
+      const got = new Map(res.summaries.map((s) => [s.datasetId, s.date]));
+      expect(got.get('G')).toBe('2026-11-05'); // z pliku XML
+      expect(got.get('H')).toBe('2026-11-05'); // stały adres
+      expect(got.get('J')).toBe('2026-11-05'); // data w adresie podmieniona na dzisiejszą
+      expect(got.has('K')).toBe(false);       // plik tylko w dane.gov.pl
+      expect(res.noFallback).toBe(1);
+      expect(res.errors).toHaveLength(0);
+      // Ostatni cennik z dane.gov.pl ma datę 28.10 (K): dni od 29.10 do dziś to dni awarii.
+      const outage = db.prepare("SELECT value FROM meta WHERE key = 'api_niedostepne'").get() as { value: string };
+      expect(JSON.parse(outage.value)).toEqual(['2026-10-29', '2026-10-30', '2026-10-31', '2026-11-01', '2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05']);
+      // K: ostatni cennik 28.10, "dziś" 5.11 to 8 dni, ale to dni awarii: wciąż w ofercie.
+      const m = new Model(db);
+      expect(m.asOf).toBe('2026-11-05');
+      const k = m.units.find((u) => String(u.dataset) === 'K')!;
+      expect(m.inOffer(k, m.asOf)).toBe(true);
+    } finally {
+      apiDown = false;
+      process.env.PRESENCE_GAP_DAYS = gap;
+      vi.useRealTimers();
+    }
+  });
+});
+
+describe('API działa', () => {
+  it('zapisuje dzień, w którym API odpowiadało', async () => {
+    vi.setSystemTime(new Date('2026-11-05T12:00:00Z'));
+    const db = openDb(':memory:');
+    await mod.harvest(db, { datasets: [{ id: 'C', title: 'Ceny ofertowe mieszkań C' }] });
+    expect((db.prepare("SELECT value FROM meta WHERE key = 'api_ok'").get() as { value: string }).value).toBe('2026-11-05');
     vi.useRealTimers();
   });
 });

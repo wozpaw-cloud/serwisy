@@ -48,3 +48,47 @@ export function xmlResources(xml: string, datasetTitle: string, today = new Date
   }
   return [...byUrl].map(([url, date]) => ({ date, url })).sort((a, b) => a.date.localeCompare(b.date));
 }
+
+/**
+ * Adresy pliku cennika u dewelopera na dziś, gdy API dane.gov.pl nie odpowiada.
+ * Bierzemy adres ostatnio wczytanego cennika zbioru: stały adres (plik nadpisywany
+ * codziennie) daje dzisiejszy cennik; w adresie z datą ("…_2026-12-23.xlsx",
+ * "prices/23-12-2026.csv") podmieniamy ją na dzisiejszą, a potem na wczorajszą.
+ * Pliki trzymane w samym dane.gov.pl pomijamy: są tak samo niedostępne jak API.
+ */
+export function fallbackUrls(url: string | null | undefined, today: string): XmlResource[] {
+  if (!url) return [];
+  let host: string;
+  try { host = new URL(url).hostname; } catch { return []; }
+  if (/(^|\.)dane\.gov\.pl$/i.test(host)) return [];
+  type Fmt = { re: RegExp; iso: (m: RegExpExecArray) => string; out: (d: string) => string };
+  const [Y, M, D] = [(d: string) => d.slice(0, 4), (d: string) => d.slice(5, 7), (d: string) => d.slice(8, 10)];
+  const fmts: Fmt[] = [
+    { re: /(?<!\d)(20\d\d)-(\d\d)-(\d\d)(?!\d)/g, iso: (m) => `${m[1]}-${m[2]}-${m[3]}`, out: (d) => d },
+    { re: /(?<!\d)(20\d\d)_(\d\d)_(\d\d)(?!\d)/g, iso: (m) => `${m[1]}-${m[2]}-${m[3]}`, out: (d) => `${Y(d)}_${M(d)}_${D(d)}` },
+    { re: /(?<!\d)(\d\d)-(\d\d)-(20\d\d)(?!\d)/g, iso: (m) => `${m[3]}-${m[2]}-${m[1]}`, out: (d) => `${D(d)}-${M(d)}-${Y(d)}` },
+    { re: /(?<!\d)(\d\d)\.(\d\d)\.(20\d\d)(?!\d)/g, iso: (m) => `${m[3]}-${m[2]}-${m[1]}`, out: (d) => `${D(d)}.${M(d)}.${Y(d)}` },
+    { re: /(?<!\d)(20\d\d)(\d\d)(\d\d)(?!\d)/g, iso: (m) => `${m[1]}-${m[2]}-${m[3]}`, out: (d) => d.replaceAll('-', '') },
+  ];
+  const valid = (iso: string) => !Number.isNaN(Date.parse(iso + 'T00:00:00Z')) && new Date(iso + 'T00:00:00Z').toISOString().startsWith(iso);
+  const hits: { start: number; end: number; iso: string; fmt: Fmt }[] = [];
+  for (const f of fmts) {
+    for (const m of url.matchAll(f.re)) {
+      const iso = f.iso(m as RegExpExecArray);
+      const start = m.index!, end = start + m[0].length;
+      if (valid(iso) && !hits.some((h) => start < h.end && end > h.start)) hits.push({ start, end, iso, fmt: f });
+    }
+  }
+  if (!hits.length) return [{ date: today, url }];
+  // Data pliku: najczęstsza data w adresie; podmieniamy tylko jej wystąpienia.
+  const counts = new Map<string, number>();
+  for (const h of hits) counts.set(h.iso, (counts.get(h.iso) ?? 0) + 1);
+  const fileDate = [...counts].sort((a, b) => b[1] - a[1])[0][0];
+  const mine = hits.filter((h) => h.iso === fileDate).sort((a, b) => b.start - a.start);
+  const yesterday = new Date(Date.parse(today + 'T00:00:00Z') - 86400000).toISOString().slice(0, 10);
+  return [today, yesterday].filter((d) => d > fileDate).map((d) => {
+    let u = url;
+    for (const h of mine) u = u.slice(0, h.start) + h.fmt.out(d) + u.slice(h.end);
+    return { date: d, url: u };
+  });
+}

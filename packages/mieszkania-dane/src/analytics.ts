@@ -283,7 +283,14 @@ export class Model {
     // Lokal z ostatniego cennika swojego zbioru jest w ofercie "dziś", jeśli ten cennik jest
     // świeży (najwyżej 7 dni): nie każdy deweloper publikuje codziennie.
     const dsLast = new Map((db.prepare('SELECT id, last_snapshot FROM datasets').all() as { id: string; last_snapshot: string | null }[]).map((r) => [String(r.id), r.last_snapshot]));
-    const freshFrom = addDays(this.asOf, -STALE_DAYS);
+    // Dni awarii API dane.gov.pl się nie liczą: nie dało się sprawdzić, czy zbiór ma nowszy cennik.
+    let outage = new Set<string>();
+    try {
+      const row = db.prepare("SELECT value FROM meta WHERE key = 'api_niedostepne'").get() as { value: string } | undefined;
+      if (row) outage = new Set(JSON.parse(row.value) as string[]);
+    } catch { /* brak tabeli meta albo uszkodzony wpis: bez dni awarii */ }
+    let freshFrom = this.asOf;
+    for (let n = 0; n < STALE_DAYS; freshFrom = addDays(freshFrom, -1)) if (!outage.has(freshFrom)) n++;
     for (const u of this.units) {
       const p = u.presence.at(-1);
       const dl = dsLast.get(String(u.dataset));
@@ -294,7 +301,7 @@ export class Model {
     for (const r of db.prepare('SELECT id, last_snapshot FROM datasets').all() as { id: string; last_snapshot: string | null }[]) {
       // Nieaktualny: bez nowego cennika od 7 dni, ale jeszcze niedawno aktywny (zbiory z poprzednich
       // lat, zamknięte przez dewelopera, nie są alarmem).
-      if (r.last_snapshot && r.last_snapshot < addDays(this.asOf, -STALE_DAYS) && r.last_snapshot >= addDays(this.asOf, -60)) this.staleDatasets.add(r.id);
+      if (r.last_snapshot && r.last_snapshot < freshFrom && r.last_snapshot >= addDays(this.asOf, -60)) this.staleDatasets.add(r.id);
     }
 
     // Siatka cen: jedna tablica na datę pomiaru.

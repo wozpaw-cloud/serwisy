@@ -189,6 +189,13 @@ async function main(): Promise<number> {
       if (flag('dry-run')) return 0;
       saveRejected();
       const code = finish(db, report(res.summaries, res.errors));
+      // API niedostępne, ale są cenniki prosto od deweloperów: publikujemy, z ostrzeżeniem
+      // widocznym na stronie przebiegu. Bez żadnego cennika przebieg kończy się błędem.
+      if (res.apiDown) {
+        const warn = process.env.GITHUB_ACTIONS ? '::warning::' : '';
+        console.error(`${warn}API dane.gov.pl nie odpowiada. Cenniki wczytane prosto od deweloperów: ${res.fromFallback}; zbiory bez nowych danych: ${res.noFallback}.`);
+        return code === 0 && res.summaries.length === 0 ? 4 : code;
+      }
       // Awaria API (10-18.11.2026 każde zapytanie kończyło się "fetch failed", a przebieg
       // świecił na zielono): zapisujemy bazę, ale przebieg kończy się błędem.
       const checked = res.datasets - res.skippedDormant - res.skippedForTime;

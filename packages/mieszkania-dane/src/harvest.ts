@@ -12,7 +12,7 @@ import type { DatabaseSync } from 'node:sqlite';
 import { ingestSnapshot, type IngestSummary } from './ingest.ts';
 import { devNameFromTitle, guessFormat, parseFile, readTable, sniffFormat, type ParseResult } from './parse.ts';
 import { mapColumns } from './columns.ts';
-import { xmlResources } from './xml-source.ts';
+import { fallbackUrls, xmlResources } from './xml-source.ts';
 
 export const API = process.env.DANE_API ?? 'https://api.dane.gov.pl/1.4';
 const UA = 'prostedane.pl importer (kontakt@prostedane.pl)';
@@ -332,7 +332,39 @@ const lastTriedDates = (db: DatabaseSync) =>
  * i zapis do bazy po kolei (pamięć, SQLite). Najpierw zbiory najdawniej
  * aktualizowane: gdy skończy się limit czasu, pominięte zostaną te najświeższe.
  */
-export async function harvest(db: DatabaseSync, opts: { concurrency?: number; dryRun?: boolean; limit?: number; minutes?: number; datasets?: DatasetRef[] } = {}) {
+/** Ile kolejnych zapytań do API może się nie udać (brak połączenia), zanim uznamy API za
+ *  niedostępne i dalej pobieramy cenniki tylko od deweloperów. */
+const API_FAIL_LIMIT = 25;
+
+/** Dni, w których API dane.gov.pl nie odpowiadało (meta "api_niedostepne"): model nie liczy
+ *  ich do wieku cennika, bo nie dało się sprawdzić, czy zbiór ma nowszy. */
+export function markApiOutage(db: DatabaseSync, day: string) {
+  const row = db.prepare("SELECT value FROM meta WHERE key = 'api_niedostepne'").get() as { value: string } | undefined;
+  let days: string[] = [];
+  try { days = row ? (JSON.parse(row.value) as string[]) : []; } catch { days = []; }
+  if (!days.includes(day)) days.push(day);
+  const from = new Date(Date.parse(day + 'T00:00:00Z') - 180 * 86400000).toISOString().slice(0, 10);
+  days = days.filter((d) => d >= from).sort();
+  db.prepare("INSERT OR REPLACE INTO meta(key, value) VALUES ('api_niedostepne', ?)").run(JSON.stringify(days));
+}
+
+/** Ostatni dzień, w którym API odpowiadało (meta "api_ok"; bez wpisu: data najnowszego cennika
+ *  pobranego z dane.gov.pl). Po awarii dni od niego do dziś liczą się jako dni awarii. */
+function lastApiOkDay(db: DatabaseSync): string | null {
+  const row = db.prepare("SELECT value FROM meta WHERE key = 'api_ok'").get() as { value: string } | undefined;
+  if (row?.value) return row.value;
+  const s = db.prepare("SELECT max(data_date) AS d FROM snapshots WHERE source_url LIKE '%dane.gov.pl%'").get() as { d: string | null };
+  return s.d;
+}
+
+/** Adres ostatnio wczytanego cennika każdego zbioru. */
+function lastSourceUrls(db: DatabaseSync): Map<string, string> {
+  const rows = db.prepare(`SELECT dataset_id, source_url, max(data_date) AS d FROM snapshots
+    WHERE status IN ('ok', 'ostrzezenie') AND source_url IS NOT NULL GROUP BY dataset_id`).all() as { dataset_id: string; source_url: string }[];
+  return new Map(rows.map((r) => [String(r.dataset_id), r.source_url]));
+}
+
+export async function harvest(db: DatabaseSync, opts: { concurrency?: number; dryRun?: boolean; limit?: number; minutes?: number; datasets?: DatasetRef[]; apiFailLimit?: number } = {}) {
   const datasets = opts.datasets ?? (await listDeveloperDatasets({ stopAfter: opts.limit })).slice(0, opts.limit ?? Infinity);
   const last = lastSnapshots(db);
   const tried = lastTriedDates(db);
@@ -361,18 +393,46 @@ export async function harvest(db: DatabaseSync, opts: { concurrency?: number; dr
   };
   const yesterday = new Date(Date.parse(today) - 86400000).toISOString().slice(0, 10);
   let fromXml = 0;
+  // Awaria API (10-18.11 i od 23.12.2026 każde połączenie z serwerów GitHuba kończyło się
+  // przekroczeniem czasu): po API_FAIL_LIMIT kolejnych nieudanych zapytaniach przestajemy
+  // pytać API i bierzemy cenniki prosto od deweloperów (plik XML zbioru albo adres pliku).
+  let apiDown = false;
+  let apiFailRun = 0;
+  let apiOk = 0;
+  let fromFallback = 0;
+  let noFallback = 0;
+  const failLimit = opts.apiFailLimit ?? API_FAIL_LIMIT;
+  const lastUrls = lastSourceUrls(db);
 
   await pool(ordered, opts.concurrency ?? 8, async (ds) => {
     if (!opts.limit && dormant(ds)) { skippedDormant++; return; }
     if (Date.now() >= deadline) { skippedForTime++; return; }
     if (Date.now() - lastLog > 60000) { lastLog = Date.now(); console.error(`import: ${checked} z ${ordered.length} zbiorów, nowych cenników ${summaries.length} (z XML deweloperów ${fromXml}), błędów ${errors.length}`); }
     try {
-      const [res] = await listResources(ds.id, 1);
+      let res: ResourceRef | undefined;
+      let apiFailed = apiDown;
+      if (!apiDown) {
+        try {
+          [res] = await listResources(ds.id, 1);
+          apiFailRun = 0;
+          apiOk++;
+        } catch (e) {
+          if (e instanceof RequestError) throw e; // błąd tego zbioru (np. 404), nie awaria API
+          apiFailed = true;
+          if (++apiFailRun >= failLimit && !apiDown) {
+            apiDown = true;
+            // Dni od ostatniego działania API (najwyżej 30) też są dniami awarii.
+            const ok = lastApiOkDay(db);
+            for (let d = today, n = 0; n < 30 && (!ok || d > ok); d = new Date(Date.parse(d) - 86400000).toISOString().slice(0, 10), n++) markApiOutage(db, d);
+            console.error(`UWAGA: API dane.gov.pl nie odpowiada (${apiFailRun} nieudanych zapytań z rzędu: ${String((e as Error).message ?? e)}). Dalej tylko cenniki od deweloperów.`);
+          }
+        }
+      }
       if (opts.dryRun) { if (res) console.log(JSON.stringify({ dataset: ds, resource: res.raw }, null, 1)); return; }
       const prev = last.get(ds.id) ?? null;
       // Najnowszy dzień już obsłużony (wczytany albo odrzucony): ten plik nie wraca.
       const known = [prev, tried.get(ds.id) ?? null].filter((x): x is string => !!x).sort().at(-1) ?? null;
-      type Pick = { date: string; url: string; urls: string[]; format: string; xml: boolean };
+      type Pick = { date: string; url: string; urls: string[]; format: string; xml: boolean; guess?: boolean };
       let cands: Pick[] = res && (!known || res.date > known) ? [{ date: res.date, url: res.url, urls: res.urls, format: res.format, xml: false }] : [];
       // Portal w tyle za plikiem XML dewelopera (od 27.10.2026 nie zakłada z nich nowych zasobów):
       // nowsze cenniki bierzemy prosto z adresów w tym pliku.
@@ -386,14 +446,25 @@ export async function harvest(db: DatabaseSync, opts: { concurrency?: number; dr
           errors.push({ datasetId: ds.id, error: `plik XML dewelopera: ${String((e as Error).message ?? e)}` });
         }
       }
+      // Bez API i bez pliku XML: adres ostatniego cennika zbioru u dewelopera (stały albo z dzisiejszą
+      // datą). Taki adres może nie istnieć, więc nieudane pobranie nie jest błędem zbioru.
+      if (apiFailed && !cands.length) {
+        for (const g of fallbackUrls(lastUrls.get(ds.id), today)) {
+          if (known && g.date <= known) continue;
+          cands.push({ date: g.date, url: g.url, urls: [g.url], format: guessFormat(g.url, ''), xml: false, guess: true });
+        }
+      }
       // Tylko najnowszy cennik: ciągłość obecności lokali między cennikami zapewnia import
       // (lokal z poprzedniego cennika zbioru jest w ofercie bez przerwy), a po kilkunastu
       // dniach awarii pośrednie cenniki tysięcy zbiorów nie zmieściłyby się w jednym przebiegu.
-      const newest = cands.sort((a, b) => a.date.localeCompare(b.date)).at(-1);
-      for (const p of newest ? [newest] : []) {
+      // Zgadnięte adresy (bez API) próbujemy od najnowszego, aż któryś istnieje.
+      const sorted = cands.sort((a, b) => b.date.localeCompare(a.date));
+      const picks = sorted.length && sorted[0].guess ? sorted : sorted.slice(0, 1);
+      let got = false;
+      for (const p of picks) {
         let buf: Buffer;
         try { buf = await downloadAny(p.urls); } catch (e) {
-          errors.push({ datasetId: ds.id, error: `${p.date}: ${String((e as Error).message ?? e)}` });
+          if (!p.guess) errors.push({ datasetId: ds.id, error: `${p.date}: ${String((e as Error).message ?? e)}` });
           continue;
         }
         await parseSlot(async () => {
@@ -402,7 +473,11 @@ export async function harvest(db: DatabaseSync, opts: { concurrency?: number; dr
           summaries.push(ingestSnapshot(db, { datasetId: ds.id, title: ds.title, date: p.date, sourceUrl: p.url }, parsed));
         });
         if (p.xml) fromXml++;
+        if (apiFailed) fromFallback++;
+        got = true;
+        break;
       }
+      if (apiFailed && !got) noFallback++;
     } catch (e) {
       errors.push({ datasetId: ds.id, error: String((e as Error).message ?? e) });
     } finally {
@@ -410,8 +485,10 @@ export async function harvest(db: DatabaseSync, opts: { concurrency?: number; dr
     }
   });
   console.error(`import: sprawdzono ${checked} zbiorów, nowych cenników ${summaries.length} (z plików XML deweloperów ${fromXml}), błędów ${errors.length}, uśpionych pominiętych ${skippedDormant}`);
+  if (apiDown) console.error(`import: API niedostępne; cenniki prosto od deweloperów: ${fromFallback}, zbiorów bez zapasowego źródła: ${noFallback}`);
+  else if (apiOk > 0 && !opts.dryRun) db.prepare("INSERT OR REPLACE INTO meta(key, value) VALUES ('api_ok', ?)").run(today);
   if (skippedForTime) console.error(`import: limit czasu, pominięto ${skippedForTime} zbiorów (wejdą jutro)`);
-  return { datasets: datasets.length, summaries, errors, skippedForTime, skippedDormant, fromXml };
+  return { datasets: datasets.length, summaries, errors, skippedForTime, skippedDormant, fromXml, apiDown, fromFallback, noFallback };
 }
 
 /** Cenniki do historii: jeden na okres (domyślnie 28 dni) i zawsze najnowszy, jeden na dzień. */
