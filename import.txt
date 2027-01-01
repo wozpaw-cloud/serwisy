@@ -1,0 +1,60 @@
+UWAGA: API dane.gov.pl nie odpowiada (25 nieudanych zapytań z rzędu: fetch failed). Dalej tylko cenniki od deweloperów.
+import: 25 z 19882 zbiorów, nowych cenników 0 (z XML deweloperów 0), błędów 0
+import: 1091 z 19882 zbiorów, nowych cenników 3 (z XML deweloperów 3), błędów 39
+import: 2059 z 19882 zbiorów, nowych cenników 8 (z XML deweloperów 8), błędów 73
+import: 4905 z 19882 zbiorów, nowych cenników 14 (z XML deweloperów 14), błędów 121
+import: 5830 z 19882 zbiorów, nowych cenników 18 (z XML deweloperów 17), błędów 152
+import: 6351 z 19882 zbiorów, nowych cenników 19 (z XML deweloperów 18), błędów 239
+import: 6595 z 19882 zbiorów, nowych cenników 33 (z XML deweloperów 32), błędów 242
+import: 6832 z 19882 zbiorów, nowych cenników 40 (z XML deweloperów 39), błędów 242
+import: 7125 z 19882 zbiorów, nowych cenników 93 (z XML deweloperów 88), błędów 242
+import: 7451 z 19882 zbiorów, nowych cenników 137 (z XML deweloperów 130), błędów 242
+import: 7735 z 19882 zbiorów, nowych cenników 259 (z XML deweloperów 157), błędów 246
+import: 8157 z 19882 zbiorów, nowych cenników 261 (z XML deweloperów 159), błędów 249
+import: 8546 z 19882 zbiorów, nowych cenników 261 (z XML deweloperów 159), błędów 255
+import: 8961 z 19882 zbiorów, nowych cenników 262 (z XML deweloperów 160), błędów 259
+import: 9385 z 19882 zbiorów, nowych cenników 262 (z XML deweloperów 160), błędów 261
+import: 9807 z 19882 zbiorów, nowych cenników 262 (z XML deweloperów 160), błędów 264
+import: 10261 z 19882 zbiorów, nowych cenników 262 (z XML deweloperów 160), błędów 267
+import: sprawdzono 10628 zbiorów, nowych cenników 262 (z plików XML deweloperów 160), błędów 271, uśpionych pominiętych 9254
+import: API niedostępne; cenniki prosto od deweloperów: 262, zbiorów bez zapasowego źródła: 10357
+{
+ "status": "ok",
+ "asOf": "2027-01-01",
+ "unitsInOffer": 174726,
+ "files": 262,
+ "problems": 378,
+ "przyczyny": {
+  "blad: plik XML dewelopera: fetch failed": 75,
+  "blad: plik XML dewelopera: HTTP 403 przy pobieraniu": 75,
+  "blad: plik XML dewelopera: HTTP 404 przy pobieraniu": 68,
+  "blad: plik XML dewelopera: HTTP 400 przy pobieraniu": 16,
+  "blad: fetch failed": 14,
+  "odrzucony: brak kolumn: city": 10,
+  "blad: HTTP 404 przy pobieraniu": 7,
+  "blad: Maximum nested tags exceeded": 4,
+  "odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pr": 3,
+  "odrzucony: brak opisu": 3,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":24}": 3,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":4}": 3,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":13}": 3,
+  "ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":7}": 3,
+  "blad: stary format Excel (.xls) nie jest obsługiwany": 3,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":21}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":2}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":1}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":9}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":38}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":11}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":53}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":6}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":1}": 2,
+  "ostrzezenie: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":27,\"cena c": 1,
+  "odrzucony: brak kolumn: city, unitRef, priceM2": 1,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":8}": 1,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":12}": 1,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":14}": 1,
+  "ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":36}": 1
+ }
+}
+::warning::API dane.gov.pl nie odpowiada. Cenniki wczytane prosto od deweloperów: 262; zbiory bez nowych danych: 10357.

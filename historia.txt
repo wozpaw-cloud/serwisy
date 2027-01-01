@@ -1,0 +1,11 @@
+UWAGA: API nie podało listy zbiorów (fetch failed). Używam listy z 2027-01-01: 19882 zbiorów.
+historia: lista gotowa, zbiorów 0, cenników do wczytania 0, błędów API 0
+{"historia":{"zbiory":19882,"doWczytania":0,"pozostalo":0,"bledyApi":0,"bledyPlikow":0,"limitCzasu":false}}
+{
+ "status": "historia",
+ "asOf": "2027-01-01",
+ "unitsInOffer": 174712,
+ "files": 0,
+ "problems": 0,
+ "przyczyny": {}
+}

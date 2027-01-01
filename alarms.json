@@ -1,0 +1,849 @@
+{
+ "generated": "2027-01-01T21:16:02.598Z",
+ "alarms": [
+  {
+   "level": "informacja",
+   "text": "75 × blad: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "informacja",
+   "text": "75 × blad: plik XML dewelopera: HTTP 403 przy pobieraniu"
+  },
+  {
+   "level": "informacja",
+   "text": "68 × blad: plik XML dewelopera: HTTP 404 przy pobieraniu"
+  },
+  {
+   "level": "informacja",
+   "text": "16 × blad: plik XML dewelopera: HTTP 400 przy pobieraniu"
+  },
+  {
+   "level": "informacja",
+   "text": "14 × blad: fetch failed"
+  },
+  {
+   "level": "informacja",
+   "text": "10 × odrzucony: brak kolumn: city"
+  },
+  {
+   "level": "informacja",
+   "text": "7 × blad: HTTP 404 przy pobieraniu"
+  },
+  {
+   "level": "informacja",
+   "text": "4 × blad: Maximum nested tags exceeded"
+  },
+  {
+   "level": "informacja",
+   "text": "3 × odrzucony: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla pr"
+  },
+  {
+   "level": "informacja",
+   "text": "3 × odrzucony: brak opisu"
+  },
+  {
+   "level": "informacja",
+   "text": "3 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":24}"
+  },
+  {
+   "level": "informacja",
+   "text": "3 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "level": "informacja",
+   "text": "3 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":13}"
+  },
+  {
+   "level": "informacja",
+   "text": "3 × ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":7}"
+  },
+  {
+   "level": "informacja",
+   "text": "3 × blad: stary format Excel (.xls) nie jest obsługiwany"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":21}"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":2}"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":1}"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":9}"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":38}"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":11}"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":53}"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak ceny za m²\":6}"
+  },
+  {
+   "level": "informacja",
+   "text": "2 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":1}"
+  },
+  {
+   "level": "informacja",
+   "text": "1 × ostrzezenie: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":27,\"cena c"
+  },
+  {
+   "level": "informacja",
+   "text": "1 × odrzucony: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "informacja",
+   "text": "1 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":8}"
+  },
+  {
+   "level": "informacja",
+   "text": "1 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":12}"
+  },
+  {
+   "level": "informacja",
+   "text": "1 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":14}"
+  },
+  {
+   "level": "informacja",
+   "text": "1 × ostrzezenie: odrzucone wiersze: {\"brak numeru lokalu\":36}"
+  },
+  {
+   "level": "blad",
+   "text": "5687: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "12462: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "12624: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "15362: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "15943: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "20633: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "20842: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "41841: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "31476: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "28762: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "25792: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "25791: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "24217: brak kolumn: city"
+  },
+  {
+   "level": "blad",
+   "text": "23936: odrzucony"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10559: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":27,\"cena całkowita poza zakresem\":2}"
+  },
+  {
+   "level": "blad",
+   "text": "36204: odrzucony"
+  },
+  {
+   "level": "blad",
+   "text": "20696: nowe kolumny: Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla prawa niezbędnego | Identyfikator lokalu mieszkalnego albo domu jednorodzinnego dla innego świadczenia"
+  },
+  {
+   "level": "blad",
+   "text": "43436: brak kolumn: city, unitRef, priceM2"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6411: odrzucone wiersze: {\"brak numeru lokalu\":8}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6412: odrzucone wiersze: {\"brak numeru lokalu\":24}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6414: odrzucone wiersze: {\"brak numeru lokalu\":12}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6413: odrzucone wiersze: {\"brak numeru lokalu\":14}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6416: odrzucone wiersze: {\"brak numeru lokalu\":36}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6417: odrzucone wiersze: {\"brak numeru lokalu\":84}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "6418: odrzucone wiersze: {\"brak numeru lokalu\":63}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9482: odrzucone wiersze: {\"brak numeru lokalu\":46}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "10310: odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11146: odrzucone wiersze: {\"brak numeru lokalu\":21}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "11879: odrzucone wiersze: {\"brak numeru lokalu\":21}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "13599: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":10}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "14907: odrzucone wiersze: {\"brak numeru lokalu\":129}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15325: odrzucone wiersze: {\"brak numeru lokalu\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15350: odrzucone wiersze: {\"cena całkowita poza zakresem\":3,\"powierzchnia poza zakresem\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15654: odrzucone wiersze: {\"brak ceny za m²\":2,\"cena całkowita poza zakresem\":11,\"nie lokal mieszkalny (parking, komórka, usługi)\":16}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15811: odrzucone wiersze: {\"brak numeru lokalu\":101}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "15968: odrzucone wiersze: {\"brak numeru lokalu\":116}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "18507: odrzucone wiersze: {\"brak numeru lokalu\":80}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "18510: odrzucone wiersze: {\"brak numeru lokalu\":13}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "18511: odrzucone wiersze: {\"brak numeru lokalu\":106}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "18746: odrzucone wiersze: {\"brak ceny za m²\":15}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "18760: odrzucone wiersze: {\"brak ceny za m²\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "18509: odrzucone wiersze: {\"brak numeru lokalu\":24}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "19473: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":80}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "20622: odrzucone wiersze: {\"brak numeru lokalu\":172}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "20693: odrzucone wiersze: {\"brak numeru lokalu\":652}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "20699: odrzucone wiersze: {\"brak numeru lokalu\":232}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22037: odrzucone wiersze: {\"brak numeru lokalu\":170}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "44241: odrzucone wiersze: {\"brak numeru lokalu\":150}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "43114: odrzucone wiersze: {\"brak numeru lokalu\":34}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "37182: odrzucone wiersze: {\"brak numeru lokalu\":229}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "37222: odrzucone wiersze: {\"brak numeru lokalu\":103}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "35194: odrzucone wiersze: {\"brak numeru lokalu\":228}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "33289: odrzucone wiersze: {\"brak numeru lokalu\":241}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "32323: odrzucone wiersze: {\"brak numeru lokalu\":48}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "30409: odrzucone wiersze: {\"nie lokal mieszkalny (parking, komórka, usługi)\":36}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "29164: odrzucone wiersze: {\"brak numeru lokalu\":9}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "29166: odrzucone wiersze: {\"brak ceny za m²\":7}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "27075: odrzucone wiersze: {\"brak numeru lokalu\":576,\"brak ceny za m²\":65,\"nie lokal mieszkalny (parking, komórka, usługi)\":14}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "26467: odrzucone wiersze: {\"brak numeru lokalu\":60}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "24408: odrzucone wiersze: {\"brak numeru lokalu\":30}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22600: odrzucone wiersze: {\"brak numeru lokalu\":13}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22598: odrzucone wiersze: {\"brak ceny za m²\":12,\"brak numeru lokalu\":42}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22594: odrzucone wiersze: {\"brak ceny za m²\":11,\"brak numeru lokalu\":19}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22590: odrzucone wiersze: {\"brak numeru lokalu\":38}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22587: odrzucone wiersze: {\"brak ceny za m²\":17}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22578: odrzucone wiersze: {\"brak ceny za m²\":185}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22576: odrzucone wiersze: {\"brak numeru lokalu\":11}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22577: odrzucone wiersze: {\"brak numeru lokalu\":148}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22572: odrzucone wiersze: {\"brak ceny za m²\":7}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22567: odrzucone wiersze: {\"brak numeru lokalu\":6}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22571: odrzucone wiersze: {\"brak numeru lokalu\":10}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22569: odrzucone wiersze: {\"brak numeru lokalu\":37}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22561: odrzucone wiersze: {\"brak ceny za m²\":4}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22562: odrzucone wiersze: {\"brak numeru lokalu\":53}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22560: odrzucone wiersze: {\"brak numeru lokalu\":45}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22559: odrzucone wiersze: {\"brak numeru lokalu\":81}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22549: odrzucone wiersze: {\"brak numeru lokalu\":24}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22544: odrzucone wiersze: {\"brak ceny za m²\":6}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22547: odrzucone wiersze: {\"brak numeru lokalu\":186}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22543: odrzucone wiersze: {\"brak ceny za m²\":6}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22541: odrzucone wiersze: {\"brak numeru lokalu\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22531: odrzucone wiersze: {\"brak ceny za m²\":7}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22539: odrzucone wiersze: {\"brak ceny za m²\":72,\"brak numeru lokalu\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22532: odrzucone wiersze: {\"brak numeru lokalu\":16}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22530: odrzucone wiersze: {\"brak numeru lokalu\":3}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22522: odrzucone wiersze: {\"brak numeru lokalu\":2}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22515: odrzucone wiersze: {\"brak numeru lokalu\":9}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22512: odrzucone wiersze: {\"brak numeru lokalu\":13}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22511: odrzucone wiersze: {\"brak numeru lokalu\":206}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22509: odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22499: odrzucone wiersze: {\"brak ceny za m²\":22}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22486: odrzucone wiersze: {\"brak ceny za m²\":3}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22487: odrzucone wiersze: {\"brak numeru lokalu\":91}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22484: odrzucone wiersze: {\"brak numeru lokalu\":17}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22483: odrzucone wiersze: {\"brak numeru lokalu\":145}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22474: odrzucone wiersze: {\"brak ceny za m²\":5}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22475: odrzucone wiersze: {\"brak numeru lokalu\":141}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22471: odrzucone wiersze: {\"brak ceny za m²\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22465: odrzucone wiersze: {\"cena całkowita poza zakresem\":60,\"brak numeru lokalu\":11}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22464: odrzucone wiersze: {\"brak numeru lokalu\":1}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22457: odrzucone wiersze: {\"brak numeru lokalu\":53}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22455: odrzucone wiersze: {\"brak numeru lokalu\":126}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22452: odrzucone wiersze: {\"brak numeru lokalu\":11}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22448: odrzucone wiersze: {\"brak numeru lokalu\":4}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "22447: odrzucone wiersze: {\"brak numeru lokalu\":26}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "9372: odrzucone wiersze: {\"brak numeru lokalu\":43}"
+  },
+  {
+   "level": "ostrzezenie",
+   "text": "18792: odrzucone wiersze: {\"brak numeru lokalu\":38}"
+  },
+  {
+   "level": "blad",
+   "text": "5371: plik XML dewelopera: HTTP 404 przy pobieraniu https://www.dane.innotechs.pl/rcm/ZUW_URBEX_ZLOTORYJA.xml"
+  },
+  {
+   "level": "blad",
+   "text": "5774: plik XML dewelopera: HTTP 404 przy pobieraniu https://studio23.pl/becher/dane/turystyczna/Ceny_mieszkan_Becher_Turystyczna.xml"
+  },
+  {
+   "level": "blad",
+   "text": "5716: plik XML dewelopera: HTTP 404 przy pobieraniu https://sasanka.eu/wp-content/uploads/deweloper-data/dom-modelowy-w-kapinie/current.xml"
+  },
+  {
+   "level": "blad",
+   "text": "5816: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "6484: plik XML dewelopera: HTTP 404 przy pobieraniu https://studio23.pl/becher/dane/sosnowy1/Ceny_mieszkan_Becher_sosnowypark1.xml"
+  },
+  {
+   "level": "blad",
+   "text": "5819: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "8239: plik XML dewelopera: HTTP 403 przy pobieraniu https://www.botanicpark.pl/mieszkania/uploads/xml/xmlbotanicpark-01.xml"
+  },
+  {
+   "level": "blad",
+   "text": "7396: 2025-09-16: HTTP 404 przy pobieraniu https://app.netbyapp.pl/api/files/investments/0199095c-d077-723b-882b-7133742a24f1/datasets/0199095c-d077-723b-882b-7133742a24f1-2025-09-16.csv"
+  },
+  {
+   "level": "blad",
+   "text": "8815: plik XML dewelopera: HTTP 404 przy pobieraniu https://deweloperzy.rendpro.com/open-data/osiedle-z-oty-k-os/osiedle-z-oty-k-os.xml"
+  },
+  {
+   "level": "blad",
+   "text": "8711: plik XML dewelopera: HTTP 404 przy pobieraniu https://mieszkania.repinski.pl/wp-content/uploads/ceny-ofertowe/CenyOfertoweMieszkan.xml"
+  },
+  {
+   "level": "blad",
+   "text": "9648: plik XML dewelopera: HTTP 403 przy pobieraniu https://www.under4est.pl/generator/datasets.xml"
+  },
+  {
+   "level": "blad",
+   "text": "9684: plik XML dewelopera: HTTP 404 przy pobieraniu http://camar.thtg.io/api/v1/public/prices/eec8e63d-d996-4b2a-9180-f3388c6d04be.xml"
+  },
+  {
+   "level": "blad",
+   "text": "7915: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "9946: 2026-10-31: HTTP 404 przy pobieraniu https://deweloperserwer.eu/dane.gov.pl/links/Mostostal4.csv"
+  },
+  {
+   "level": "blad",
+   "text": "10055: plik XML dewelopera: HTTP 404 przy pobieraniu https://deweloperzy.rendpro.com/open-data/osiedle-z-oty-k-os/osiedle-z-oty-k-os.xml"
+  },
+  {
+   "level": "blad",
+   "text": "9910: 2026-10-31: HTTP 404 przy pobieraniu https://deweloperserwer.eu/dane.gov.pl/links/Mostostal1.csv"
+  },
+  {
+   "level": "blad",
+   "text": "10024: 2025-11-27: HTTP 404 przy pobieraniu https://app.netbyapp.pl/api/files/investments/01990f9d-7b08-703a-b612-9ef2c8df2544/datasets/01990f9d-7b08-703a-b612-9ef2c8df2544-2025-11-27.csv"
+  },
+  {
+   "level": "blad",
+   "text": "9992: 2026-10-31: HTTP 404 przy pobieraniu https://deweloperserwer.eu/dane.gov.pl/links/Mostostal2.csv"
+  },
+  {
+   "level": "blad",
+   "text": "8865: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "10495: plik XML dewelopera: HTTP 404 przy pobieraniu https://www.triadadom.pl/datasets/developer.xml"
+  },
+  {
+   "level": "blad",
+   "text": "10272: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "11303: stary format Excel (.xls) nie jest obsługiwany"
+  },
+  {
+   "level": "blad",
+   "text": "11404: plik XML dewelopera: HTTP 403 przy pobieraniu https://inwestycjaozarow.pl/wp-content/uploads/mieszkania-xml/datasets.xml"
+  },
+  {
+   "level": "blad",
+   "text": "11201: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "12951: plik XML dewelopera: HTTP 404 przy pobieraniu https://nookinvest.pl/xml/dataset_nook_dr.xml"
+  },
+  {
+   "level": "blad",
+   "text": "11769: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "13276: plik XML dewelopera: HTTP 403 przy pobieraniu https://bydgoska23.pl/wp-content/uploads/raporty/dataset.xml"
+  },
+  {
+   "level": "blad",
+   "text": "12698: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "13590: plik XML dewelopera: HTTP 502 przy pobieraniu https://dwe.thtg.io/api/v1/public/prices/1cc52519-2034-422d-b70c-8f9f2fbea49e.xml"
+  },
+  {
+   "level": "blad",
+   "text": "13701: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "14135: plik XML dewelopera: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "16307: plik XML dewelopera: HTTP 403 przy pobieraniu https://vistapark.pl/wp-content/uploads/xls-xml/cennik.xml"
+  },
+  {
+   "level": "blad",
+   "text": "18559: 2026-04-16: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "18557: 2026-04-16: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "18560: 2026-04-16: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "18562: 2026-04-16: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "19590: stary format Excel (.xls) nie jest obsługiwany"
+  },
+  {
+   "level": "blad",
+   "text": "20099: plik XML dewelopera: HTTP 403 przy pobieraniu https://duetpodlasem.pl/dane-gov/otwarte-dane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "11398: plik XML dewelopera: HTTP 522 przy pobieraniu https://enklawa.wlasnem.pl/storage/app/media/danegov/osiedle-enklawa/data.xml"
+  },
+  {
+   "level": "blad",
+   "text": "19555: 2027-01-01: HTTP 502 przy pobieraniu https://haaly-dane-gov.netlify.app/stary-gaj.csv"
+  },
+  {
+   "level": "blad",
+   "text": "20338: 2026-04-16: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "21694: 2027-01-01: HTTP 404 przy pobieraniu https://ppjdeweloper.pl/api/export/csv?developerId=cmgi7r93y0000wm0j4c9gnjha"
+  },
+  {
+   "level": "blad",
+   "text": "15701: 2027-01-01: HTTP 401 przy pobieraniu https://nowemalomice.pl/wp-json/reh/v1/prices.csv?dataset_id=1&date=2027-01-01&format=csv"
+  },
+  {
+   "level": "blad",
+   "text": "37527: 2027-01-01: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "35743: 2026-09-11: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "31645: 2027-01-01: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "31644: 2027-01-01: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "31643: 2027-01-01: fetch failed"
+  },
+  {
+   "level": "blad",
+   "text": "28640: Quote Not Closed: the parsing is finished with an opening quote at line 13"
+  },
+  {
+   "level": "blad",
+   "text": "31126: plik XML dewelopera: HTTP 500 przy pobieraniu https://tawulkowa.pl/api/dane.xml/"
+  },
+  {
+   "level": "blad",
+   "text": "24933: plik XML dewelopera: HTTP 400 przy pobieraniu https://workflow.bryksy.pl/api/fis/v1/gov/212/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "23472: plik XML dewelopera: HTTP 403 przy pobieraniu https://arinvest.com.pl/arinvest-xml/ceny-ofertowe-mieszkan-arinvest.xml"
+  },
+  {
+   "level": "blad",
+   "text": "23877: plik XML dewelopera: HTTP 400 przy pobieraniu https://api.nekor.pl/api/fis/v1/gov/3/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "22642: stary format Excel (.xls) nie jest obsługiwany"
+  },
+  {
+   "level": "blad",
+   "text": "10216: plik XML dewelopera: HTTP 403 przy pobieraniu https://3d-nadzalewem.pl/wp-content/uploads/dane-gov-pl/zbiordanych3DDevelopmentB4spzoo.xml"
+  },
+  {
+   "level": "blad",
+   "text": "23572: plik XML dewelopera: HTTP 403 przy pobieraniu https://prostacena.pl/developer/3d9ce16a-7d19-4d2c-b645-29be6c0e1c7f/exports.xml"
+  },
+  {
+   "level": "blad",
+   "text": "37278: plik XML dewelopera: HTTP 403 przy pobieraniu https://prostacena.pl/developer/f855a38b-67f2-4f0d-b965-25fd5289feab/exports.xml"
+  },
+  {
+   "level": "blad",
+   "text": "15158: Maximum nested tags exceeded"
+  },
+  {
+   "level": "blad",
+   "text": "13650: 2027-01-01: HTTP 403 przy pobieraniu https://www.apartamenty.da-ko.pl/wp-content/uploads/cennik_inwestycji_da_ko_apartamenty_sp_z_o_o_2027-01-01.xlsx"
+  },
+  {
+   "level": "blad",
+   "text": "20357: 2027-01-01: HTTP 404 przy pobieraniu https://axet.pro/deweloper/gov/triokonarskiego/Ceny-ofertowe-mieszkan-dewelopera-Trio-Konarskiego-2027-01-01.csv"
+  },
+  {
+   "level": "blad",
+   "text": "26840: plik XML dewelopera: HTTP 401 przy pobieraniu https://slonecznystok.eu/eptowhit/jcm-offers/metadata-spOlnik-firma-budowlana-roman-spOlnik.xml"
+  },
+  {
+   "level": "blad",
+   "text": "17415: plik XML dewelopera: HTTP 400 przy pobieraniu https://develogic.dh.pl/api/fis/v1/gov/7/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "17416: plik XML dewelopera: HTTP 400 przy pobieraniu https://develogic.dh.pl/api/fis/v1/gov/79/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "17418: plik XML dewelopera: HTTP 400 przy pobieraniu https://develogic.dh.pl/api/fis/v1/gov/10/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "17419: plik XML dewelopera: HTTP 400 przy pobieraniu https://develogic.dh.pl/api/fis/v1/gov/83/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "19202: plik XML dewelopera: HTTP 400 przy pobieraniu https://crm.aurechome.pl/api/fis/v1/gov/16/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "21199: plik XML dewelopera: HTTP 400 przy pobieraniu https://crm.aurechome.pl/api/fis/v1/gov/7/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "21201: plik XML dewelopera: HTTP 400 przy pobieraniu https://crm.aurechome.pl/api/fis/v1/gov/6/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "21431: plik XML dewelopera: HTTP 400 przy pobieraniu https://crm.aurechome.pl/api/fis/v1/gov/3/otwartedane.xml"
+  },
+  {
+   "level": "blad",
+   "text": "32895: readTagExp returned undefined at position 20706. Context: \" \n                                                <li class=\"item-4  \"\">\n                    <a href\""
+  },
+  {
+   "level": "blad",
+   "text": "28630: Maximum nested tags exceeded"
+  },
+  {
+   "level": "blad",
+   "text": "24501: Maximum nested tags exceeded"
+  },
+  {
+   "level": "blad",
+   "text": "24502: Maximum nested tags exceeded"
+  },
+  {
+   "level": "informacja",
+   "text": "1091 cenników nie aktualizowano od ponad 7 dni."
+  }
+ ]
+}
